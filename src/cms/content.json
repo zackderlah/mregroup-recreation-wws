@@ -210,6 +210,7 @@
     "/about-us": {
       "key": "aboutus",
       "bodyClass": "page-aboutus",
+      "footerClass": "site-footer f-aboutus",
       "seo": {
         "title": "MRE Electrical Toowoomba | About Us",
         "description": "Brian Parslow from MRE Electrical has been servicing Toowoomba and the Highfields area since 1996. Call 0419 701 668 from 6:30am to 5:00pm Monday to Friday.",
@@ -415,6 +416,7 @@
     "/battery-storage": {
       "key": "batterystorage",
       "bodyClass": "page-batterystorage",
+      "footerClass": "site-footer f-batterystorage",
       "seo": {
         "title": "MRE Electrical Toowoomba | Solar Battery Storage",
         "description": "Add a battery storage system to your existing solar power system. Contact MRE Electrical in Toowoomba for a free assessment and quote. 0419 701 668",
@@ -648,6 +650,7 @@
     "/contact": {
       "key": "contact",
       "bodyClass": "page-contact",
+      "footerClass": "site-footer f-contact",
       "seo": {
         "title": "MRE Electrical Toowoomba | Contact",
         "description": "Contact MRE Electrical Toowoomba for all your Solar Power and General Electrical service needs. 0419 701 668",
@@ -815,6 +818,7 @@
     "/electrical-services": {
       "key": "electricalservices",
       "bodyClass": "page-electricalservices",
+      "footerClass": "site-footer f-electricalservices",
       "seo": {
         "title": "Electrician in Toowoomba | MRE Electrical",
         "description": "Looking for an electrician in Toowoomba that provides fast and efficient electrical service and repairs? Contact MRE Electrical on 0419 701 668.",
@@ -1169,6 +1173,7 @@
     "/": {
       "key": "home",
       "bodyClass": "page-home",
+      "footerClass": "site-footer f-home",
       "seo": {
         "title": "Solar Power Toowoomba | MRE Electrical",
         "description": "MRE Electrical is your trusted electrical contractor and solar power installer in Toowoomba and Highfields. We supply and install reliable On-Grid Solar Systems with Battery Storage options. We also provide general electrical services for home and business.",
@@ -1520,6 +1525,7 @@
     "/solar-systems-toowoomba": {
       "key": "solarsystemstoowoomba",
       "bodyClass": "page-solarsystemstoowoomba",
+      "footerClass": "site-footer f-solarsystemstoowoomba",
       "seo": {
         "title": "MRE Electrical Toowomba | Solar Power Systems",
         "description": "Worried about your next power bill? Contact MRE Electrical in Toowoomba for a free assessment and quote on a 6kW, 10kW or 13kW PV system for your home.",
