@@ -1,0 +1,14 @@
+---
+import cms from "../cms/content.json";
+import Layout from "../layouts/Layout.astro";
+import Obj from "../components/Obj.astro";
+
+const page = cms.pageContent["/battery-storage"];
+---
+<Layout site={cms.site} page={page} path="/battery-storage">
+  {page.sections.map((s) => (
+    <section class={s.cls}>
+      {s.objects.map((o) => (<Obj o={o} path="/battery-storage" />))}
+    </section>
+  ))}
+</Layout>

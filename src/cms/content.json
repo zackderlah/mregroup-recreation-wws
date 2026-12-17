@@ -1,0 +1,1957 @@
+{
+  "site": {
+    "name": "MRE Electrical",
+    "header": [
+      {
+        "type": "box",
+        "cls": "o o-h-group_57"
+      },
+      {
+        "type": "menu",
+        "cls": "o o-h-element_15",
+        "items": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Solar Systems",
+            "href": "/solar-systems-toowoomba"
+          },
+          {
+            "label": "Battery Storage",
+            "href": "/battery-storage"
+          },
+          {
+            "label": "Electrical Services",
+            "href": "/electrical-services"
+          },
+          {
+            "label": "About Us",
+            "href": "/about-us"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ],
+        "icon": "/assets/icon-b7299c5608.svg"
+      },
+      {
+        "type": "image",
+        "cls": "o o-h-element_8",
+        "src": "/assets/a4dc11-MRE-800x400-tony-electrical-holdings-plug-modified-R.webp",
+        "alt": "",
+        "href": "/"
+      },
+      {
+        "type": "text",
+        "cls": "o o-h-element_32",
+        "blocks": [
+          {
+            "tag": "h3",
+            "runs": [
+              {
+                "text": "0419 701 668",
+                "style": "color:rgb(13, 36, 75)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "bgimage",
+        "cls": "o o-h-element_32-icon",
+        "src": "/assets/icon-0c5d2346a6.svg",
+        "alt": ""
+      }
+    ],
+    "footer": [
+      {
+        "type": "box",
+        "cls": "o o-f-footerGroup_en"
+      },
+      {
+        "type": "image",
+        "cls": "o o-f-element_173",
+        "src": "/assets/3a848a-Rec-Solar-Professional-Logo.webp",
+        "alt": "MRE Electrical REC Certified Solar Installer"
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-element_6",
+        "blocks": [
+          {
+            "tag": "h3",
+            "runs": [
+              {
+                "text": "MRE Electrical Holdings",
+                "style": "color:rgb(255, 255, 255)"
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Electrical License No 86099",
+                "style": "color:rgb(255, 255, 255)"
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " "
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " "
+              },
+              {
+                "text": " 0419 701 668"
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " "
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " brian@mregroup.com.au "
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " "
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " accounts@mregroup.com.au"
+              }
+            ]
+          },
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": " "
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "cls": "o o-f-element_174",
+        "src": "/assets/68b699-clean-energy-council-200px.webp",
+        "alt": "MRE Electrical Clean Energy Council Member"
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-element_7",
+        "blocks": [
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Designed by "
+              },
+              {
+                "text": "Working Websites",
+                "href": "https://www.workingwebsites.net.au",
+                "target": "_blank",
+                "style": "text-decoration:underline;color:rgb(181, 204, 242)"
+              },
+              {
+                "text": " Powered by "
+              },
+              {
+                "text": "WebWave",
+                "href": "https://webwave.com.au",
+                "target": "_blank",
+                "style": "text-decoration:underline;color:rgb(181, 204, 242)"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "fonts": [
+      "https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500&display=swap"
+    ]
+  },
+  "pageContent": {
+    "/about-us": {
+      "key": "aboutus",
+      "seo": {
+        "title": "MRE Electrical Toowoomba | About Us",
+        "description": "Brian Parslow from MRE Electrical has been servicing Toowoomba and the Highfields area since 1996. Call 0419 701 668 from 6:30am to 5:00pm Monday to Friday.",
+        "canonical": "https://mregroup.com.au/about-us"
+      },
+      "sections": [
+        {
+          "cls": "band b-aboutus-0",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-aboutus-element_141"
+            },
+            {
+              "type": "text",
+              "cls": "o o-aboutus-element_140",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "About Us",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-aboutus-1",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-aboutus-element_142",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Since 1996"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Brian Parslow and his team at MRE Electrical Holdings continue to provide smart solutions for their clients."
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "img",
+                  "src": "/assets/08cac1-Brian-About-Transparent-Cropped-lb1fuqmc.png"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "cls": "o o-aboutus-element_143",
+              "src": "/assets/4b6225-plans-bg.webp",
+              "alt": "About MRE Electrical Toowoomba"
+            }
+          ]
+        },
+        {
+          "cls": "band b-aboutus-2",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-aboutus-wSection_21"
+            },
+            {
+              "type": "text",
+              "cls": "o o-aboutus-element_154",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Brian completed his electrical apprenticeship in the small country town of Forbes in NSW."
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "He then travelled to Queensland, where he started his own \"one man band\" electrical contracting business in 1996. With new home construction booming, the demand for electrical work grew rapidly, and Brian was quickly inundated with work from local builders. Brian's \"no job is ever too big or too small\" philosophy made his clients feel valued regardless of the size or complexity of the job at hand."
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "A strong commitment to providing reliable service and a quality finish saw his business grow from a single tradesmen with one apprentice, to a team of dedicated staff who continue to reflect Brian’s ongoing commitment and professionalism."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-aboutus-3",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-aboutus-group_49"
+            },
+            {
+              "type": "box",
+              "cls": "o o-aboutus-group_50"
+            },
+            {
+              "type": "text",
+              "cls": "o o-aboutus-element_150",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Did you know you can finance your new Solar Power System for $0 upfront?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-aboutus-element_152",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Get in touch with us for all your electrical and solar requirements."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "button",
+              "cls": "o o-aboutus-element_151 btn",
+              "label": "Find out how",
+              "href": "https://brighte.com.au/homeowners/green-loan",
+              "target": "_blank"
+            },
+            {
+              "type": "button",
+              "cls": "o o-aboutus-element_153 btn",
+              "label": "Contact Us",
+              "href": "/contact",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "/battery-storage": {
+      "key": "batterystorage",
+      "seo": {
+        "title": "MRE Electrical Toowoomba | Solar Battery Storage",
+        "description": "Add a battery storage system to your existing solar power system. Contact MRE Electrical in Toowoomba for a free assessment and quote. 0419 701 668",
+        "canonical": "https://mregroup.com.au/battery-storage"
+      },
+      "sections": [
+        {
+          "cls": "band b-batterystorage-0",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-batterystorage-element_65"
+            },
+            {
+              "type": "text",
+              "cls": "o o-batterystorage-element_64",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "Battery Storage",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-batterystorage-1",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-batterystorage-element_66",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Adding Battery Storage to your PV System."
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Adding battery storage to compliment your solar system is a great way to maximise your household’s use of your own, self-generated power. Adding a battery to compliment your rooftop solar will allow you to store your excess energy generated during the day, to power your home when the sun goes down."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "cls": "o o-batterystorage-element_67",
+              "src": "/assets/db2c20-ST10000-on-House.webp",
+              "alt": "MRE Electrical Solar Battery Storage"
+            }
+          ]
+        },
+        {
+          "cls": "band b-batterystorage-2",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-batterystorage-wSection_14"
+            },
+            {
+              "type": "text",
+              "cls": "o o-batterystorage-element_111",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "How it Works",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Solar panels generate the most power in the middle of the day between 9am and 5pm. However, the average Australian consumes the most energy in the early mornings when getting ready for work, and in the evenings when returning home. Home battery storage works by storing your excess solar for your use when the sun isn’t shining, ensuring you aren’t wasting those much-needed sun rays generated during the day. The addition of battery storage allows you to use more of your own self-generated energy and reduce your need to purchase energy in peak periods, saving you money on your power bill, and reducing your carbon footprint.",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "cls": "o o-batterystorage-element_113",
+              "src": "/assets/3a7f95-Diagram-Showing-Home-Battery-Effect-on-Home-Energy-Usage-1200x498-lavpsvrr.png",
+              "alt": "How solar battery storage works"
+            }
+          ]
+        },
+        {
+          "cls": "band b-batterystorage-3",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-batterystorage-wSection_7"
+            },
+            {
+              "type": "text",
+              "cls": "o o-batterystorage-element_109",
+              "blocks": [
+                {
+                  "tag": "img",
+                  "src": "/assets/a8abbc-72-96-or-142-kWh-Battery-Storage-Capacity.webp"
+                },
+                {
+                  "tag": "img",
+                  "src": "/assets/Backup-supply_in_a-power-outage.webp"
+                },
+                {
+                  "tag": "img",
+                  "src": "/assets/Compatible-with_most_modern_Solar-Systems.webp"
+                },
+                {
+                  "tag": "img",
+                  "src": "/assets/10-year-warranty.webp"
+                },
+                {
+                  "tag": "img",
+                  "src": "/assets/Easy-Monitoring_App_and-Portal.webp"
+                },
+                {
+                  "tag": "img",
+                  "src": "/assets/Australian-Designed-for-Australian-Conditions.webp"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "cls": "o o-batterystorage-element_107",
+              "src": "/assets/103ecf-SB-Large.webp",
+              "alt": "Redback solar battery storage large"
+            },
+            {
+              "type": "image",
+              "cls": "o o-batterystorage-element_108",
+              "src": "/assets/17f3a4-SB7200-Small.webp",
+              "alt": "Redback solar battery storage small"
+            }
+          ]
+        },
+        {
+          "cls": "band b-batterystorage-4",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-batterystorage-group_33"
+            },
+            {
+              "type": "box",
+              "cls": "o o-batterystorage-group_34"
+            },
+            {
+              "type": "text",
+              "cls": "o o-batterystorage-element_114",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Did you know you can finance your new Solar Power System for $0 upfront?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-batterystorage-element_116",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Get started now with a free assessment and quote"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "button",
+              "cls": "o o-batterystorage-element_115 btn",
+              "label": "Find out how",
+              "href": "https://brighte.com.au/homeowners/green-loan",
+              "target": "_blank"
+            },
+            {
+              "type": "button",
+              "cls": "o o-batterystorage-element_117 btn",
+              "label": "Contact Us",
+              "href": "/contact",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "/contact": {
+      "key": "contact",
+      "seo": {
+        "title": "MRE Electrical Toowoomba | Contact",
+        "description": "Contact MRE Electrical Toowoomba for all your Solar Power and General Electrical service needs. 0419 701 668",
+        "canonical": "https://mregroup.com.au/contact"
+      },
+      "sections": [
+        {
+          "cls": "band b-contact-0",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-contact-element_159"
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-element_158",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "Contact Us",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-contact-1",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-contact-element_160",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Business Hours"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Monday to Friday"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "6:30am to 5:00pm"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-contact-2",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-contact-element_161",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Email Us"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-contact-3",
+          "objects": [
+            {
+              "type": "form",
+              "cls": "o o-contact-element_155",
+              "fields": [
+                {
+                  "lcls": "fl-0",
+                  "fcls": "ff-0",
+                  "tag": "input",
+                  "type": "text",
+                  "label": "Organisation Name",
+                  "name": "organisation-name",
+                  "required": false
+                },
+                {
+                  "lcls": "fl-1",
+                  "fcls": "ff-1",
+                  "tag": "input",
+                  "type": "text",
+                  "label": "First name",
+                  "name": "first-name",
+                  "required": true
+                },
+                {
+                  "lcls": "fl-2",
+                  "fcls": "ff-2",
+                  "tag": "input",
+                  "type": "text",
+                  "label": "Last Name",
+                  "name": "last-name",
+                  "required": true
+                },
+                {
+                  "lcls": "fl-3",
+                  "fcls": "ff-3",
+                  "tag": "input",
+                  "type": "email",
+                  "label": "Your e-mail:",
+                  "name": "your-e-mail",
+                  "required": true
+                },
+                {
+                  "lcls": "fl-4",
+                  "fcls": "ff-4",
+                  "tag": "input",
+                  "type": "tel",
+                  "label": "Contact Phone",
+                  "name": "contact-phone",
+                  "required": false
+                },
+                {
+                  "lcls": "fl-5",
+                  "fcls": "ff-5",
+                  "tag": "textarea",
+                  "type": "textarea",
+                  "label": "Message content:",
+                  "name": "message-content",
+                  "required": true
+                }
+              ],
+              "submit": "Send"
+            }
+          ]
+        }
+      ]
+    },
+    "/electrical-services": {
+      "key": "electricalservices",
+      "seo": {
+        "title": "Electrician in Toowoomba | MRE Electrical",
+        "description": "Looking for an electrician in Toowoomba that provides fast and efficient electrical service and repairs? Contact MRE Electrical on 0419 701 668.",
+        "canonical": "https://mregroup.com.au/electrical-services"
+      },
+      "sections": [
+        {
+          "cls": "band b-electricalservices-0",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-electricalservices-element_119"
+            },
+            {
+              "type": "text",
+              "cls": "o o-electricalservices-element_118",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "Electrical Services",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-electricalservices-1",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-electricalservices-element_120",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "General Electrical Services"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "MRE Electrical holdings are fully licensed electrical contractors. We provide a wide range of electrical services to both residential and business customers in the Toowoomba and Highfields area."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "cls": "o o-electricalservices-element_121",
+              "src": "/assets/d4c02d-electrician-working-in-living-room-1-1920.webp",
+              "alt": "MRE Electrical Services Toowoomba"
+            }
+          ]
+        },
+        {
+          "cls": "band b-electricalservices-2",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-electricalservices-wSection_17"
+            },
+            {
+              "type": "box",
+              "cls": "o o-electricalservices-group_40"
+            },
+            {
+              "type": "box",
+              "cls": "o o-electricalservices-group_41"
+            },
+            {
+              "type": "box",
+              "cls": "o o-electricalservices-group_42"
+            },
+            {
+              "type": "bgimage",
+              "cls": "o o-electricalservices-element_131",
+              "src": "/assets/icon-d5aadd1eb0.svg",
+              "alt": ""
+            },
+            {
+              "type": "bgimage",
+              "cls": "o o-electricalservices-element_134",
+              "src": "/assets/icon-a74f1d4a00.svg",
+              "alt": ""
+            },
+            {
+              "type": "bgimage",
+              "cls": "o o-electricalservices-element_137",
+              "src": "/assets/icon-f520d48c00.svg",
+              "alt": ""
+            },
+            {
+              "type": "text",
+              "cls": "o o-electricalservices-element_132",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "General Electrical"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Rewiring for older homes"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Ceiling fan installations"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Lights and power points"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Switchboard upgrades"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-electricalservices-element_138",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Safety Inspections"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Switchboards"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Smoke detectors"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Power tools"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Electrical installations"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-electricalservices-element_135",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "New Home Wiring"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "Electrical cabling"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Ethernet and data"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "TV antenna systems"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Smart home systems"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-electricalservices-3",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-electricalservices-group_37"
+            },
+            {
+              "type": "box",
+              "cls": "o o-electricalservices-group_38"
+            },
+            {
+              "type": "text",
+              "cls": "o o-electricalservices-element_127",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Did you know you can finance your new Solar Power System for $0 upfront?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-electricalservices-element_129",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Get in touch with us for all your solar power and electrical requirements."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "button",
+              "cls": "o o-electricalservices-element_128 btn",
+              "label": "Find out how",
+              "href": "https://brighte.com.au/homeowners/green-loan",
+              "target": "_blank"
+            },
+            {
+              "type": "button",
+              "cls": "o o-electricalservices-element_130 btn",
+              "label": "Contact Us",
+              "href": "/contact",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "/": {
+      "key": "home",
+      "seo": {
+        "title": "Solar Power Toowoomba | MRE Electrical",
+        "description": "MRE Electrical is your trusted electrical contractor and solar power installer in Toowoomba and Highfields. We supply and install reliable On-Grid Solar Systems with Battery Storage options. We also provide general electrical services for home and business.",
+        "canonical": "https://mregroup.com.au/"
+      },
+      "sections": [
+        {
+          "cls": "band b-home-0",
+          "objects": [
+            {
+              "type": "image",
+              "cls": "o o-home-element_14",
+              "src": "/assets/befb18-installing-solar-photovoltaic-panel-system-on-roof-2022-05-16-16-04-52-utc.webp",
+              "alt": "MRE Electrical Solar Power Installers"
+            },
+            {
+              "type": "image",
+              "cls": "o o-home-element_16",
+              "src": "/assets/71d381-electrician-working-in-living-room-800px.webp",
+              "alt": "MRE Electrical Services Toowoomba"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-element_11"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-group_2"
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-element_9",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "Electrical and Solar Contractors"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "MRE Electrical is your trusted electrical contractor and solar power installer in Toowoomba and Highfields. We supply and install:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "On-Grid Solar Systems"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Solar Energy Storage Solutions."
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "General Electrical Services."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "button",
+              "cls": "o o-home-element_10 btn",
+              "label": "Contact Us",
+              "href": "/contact",
+              "target": "_self"
+            },
+            {
+              "type": "button",
+              "cls": "o o-home-element_35 btn",
+              "label": "0419 701 668",
+              "href": "tel:0419 701 668",
+              "target": "_self"
+            },
+            {
+              "type": "image",
+              "cls": "o o-home-element_171",
+              "src": "/assets/4c8442-Rec-Solar-Professional-Logo.png",
+              "alt": "MRE Electrical REC Certified Solar Installer"
+            },
+            {
+              "type": "image",
+              "cls": "o o-home-element_172",
+              "src": "/assets/83f104-clean-energy-council-200px.webp",
+              "alt": "MRE Electrical Clean Energy Council Member"
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-1",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-home-wSection_1"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-group_4"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-group_3"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-group_5"
+            },
+            {
+              "type": "bgimage",
+              "cls": "o o-home-element_20",
+              "src": "/assets/icon-e2e22497e1.svg",
+              "alt": ""
+            },
+            {
+              "type": "bgimage",
+              "cls": "o o-home-element_19",
+              "src": "/assets/icon-68ecfcbb14.svg",
+              "alt": ""
+            },
+            {
+              "type": "bgimage",
+              "cls": "o o-home-element_22",
+              "src": "/assets/icon-2e003dd7e3.svg",
+              "alt": ""
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-element_21",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Battery Storage"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "As solar feed-in tariffs continue to be reduced, adding battery storage to your PV system is becoming an increasingly viable option. Without a battery, you're paying for your electricity as soon as the sun disappears."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-element_18",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Solar Systems"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Electricity prices are on the rise across Australia. In most states, the average cost per kWh is between 21 and 36 cents. So it's not a question of whether a PV system is profitable or not, but how long the payback period will be."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-element_23",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Electrical Services"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "MRE Electrical aren't just Solar System installers. We provide a range of general electrical services for both home and business. No job is too big or small for our qualified team of experienced electricians. Contact MRE today. "
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "button",
+              "cls": "o o-home-element_25 btn",
+              "label": "More",
+              "href": "/solar-systems-toowoomba",
+              "target": "_self"
+            },
+            {
+              "type": "button",
+              "cls": "o o-home-element_26 btn",
+              "label": "More",
+              "href": "/battery-storage",
+              "target": "_self"
+            },
+            {
+              "type": "button",
+              "cls": "o o-home-element_27 btn",
+              "label": "More",
+              "href": "/electrical-services",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-2",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-home-wSection_24",
+              "src": "/assets/7ecf95-1920_wnv3qq_img_51b84642afd1b9fae41c079cdc08c193.webp",
+              "alt": ""
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-element_170",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "What Our Clients Say",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-element_169",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "\"MRE Electrical recently installed our Solar system and also all of the electrical wiring in our new house build. We found Brian and his team to be extremely efficient, professional and knowledgeable when installing our Fronius system. Upon final handover and inspection, Brian spent quite an amount of time instructing and explaining the Fronius system. It was such a delight to receive a $13.58 power bill last month.\"",
+                      "style": "font-style:italic"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Bernie & Brenda Freyling",
+                      "style": "font-style:italic"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "bgimage",
+              "cls": "o o-home-element_169-icon",
+              "src": "/assets/7a3549-info-9a6287571384d257437ac6623ecbe460.png",
+              "alt": ""
+            }
+          ]
+        }
+      ]
+    },
+    "/solar-systems-toowoomba": {
+      "key": "solarsystemstoowoomba",
+      "seo": {
+        "title": "MRE Electrical Toowomba | Solar Power Systems",
+        "description": "Worried about your next power bill? Contact MRE Electrical in Toowoomba for a free assessment and quote on a 6kW, 10kW or 13kW PV system for your home.",
+        "canonical": "https://mregroup.com.au/solar-systems-toowoomba"
+      },
+      "sections": [
+        {
+          "cls": "band b-solarsystemstoowoomba-0",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-solarsystemstoowoomba-element_80",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "Solar Power Systems",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-solarsystemstoowoomba-1",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-solarsystemstoowoomba-element_82",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Worried about your next power bill?"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Solar energy is a fantastic method to increase your home's efficiency, lessen your carbon footprint, and increase the value of your property. With solar energy, you can take charge of your electricy bills."
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Every household has distinct energy requirements. That's why we make it our business to create solar power packages to suit your individual needs."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "cls": "o o-solarsystemstoowoomba-element_83",
+              "src": "/assets/6ae942-shocked-woman-checking-utility-bills-2022-11-07-23-32-05-utc.webp",
+              "alt": "MRE Electrical Solar Power Systems"
+            }
+          ]
+        },
+        {
+          "cls": "band b-solarsystemstoowoomba-2",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-solarsystemstoowoomba-wSection_11"
+            },
+            {
+              "type": "text",
+              "cls": "o o-solarsystemstoowoomba-element_95",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Popular System Sizes",
+                      "style": "color:rgb(0, 0, 0)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "cls": "o o-solarsystemstoowoomba-group_25"
+            },
+            {
+              "type": "box",
+              "cls": "o o-solarsystemstoowoomba-group_26"
+            },
+            {
+              "type": "box",
+              "cls": "o o-solarsystemstoowoomba-group_27"
+            },
+            {
+              "type": "bgimage",
+              "cls": "o o-solarsystemstoowoomba-element_86",
+              "src": "/assets/icon-fa23477bc8.svg",
+              "alt": ""
+            },
+            {
+              "type": "bgimage",
+              "cls": "o o-solarsystemstoowoomba-element_89",
+              "src": "/assets/icon-fa23477bc8.svg",
+              "alt": ""
+            },
+            {
+              "type": "bgimage",
+              "cls": "o o-solarsystemstoowoomba-element_92",
+              "src": "/assets/icon-fa23477bc8.svg",
+              "alt": ""
+            },
+            {
+              "type": "text",
+              "cls": "o o-solarsystemstoowoomba-element_87",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "6.6 kW"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "5kW inverter"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "16 x 415 watt solar panels"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Battery storage optional"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Smart meter for consumption monitoring"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Suggested for power bills around $450/ quarter"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Potential annual savings of $2,900 + "
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Prices start from $6,700 inc gst",
+                          "style": "font-weight:700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-solarsystemstoowoomba-element_90",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "10.4 kW"
+                    }
+                  ]
+                },
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "8kW inverter"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "25 x 415 watt solar panels"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Battery storage optional"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Smart meter for consumption monitoring"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Suggested for power bills around $700/ quarter"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Potential annual savings of $4,600 +"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Prices start from $8,900 inc gst",
+                          "style": "font-weight:700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-solarsystemstoowoomba-element_93",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "13.3 kW"
+                    }
+                  ]
+                },
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": " "
+                    }
+                  ]
+                },
+                {
+                  "tag": "ul",
+                  "items": [
+                    {
+                      "runs": [
+                        {
+                          "text": "10kW inverter"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "32 x 415 solar panels"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Battery storage optional"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Smart meter for consumption monitoring"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Suggested for power bills around $1200/quarter"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Potential annual savings of $5,800 +"
+                        }
+                      ]
+                    },
+                    {
+                      "runs": [
+                        {
+                          "text": "Prices start from $10,500 inc gst",
+                          "style": "font-weight:700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-solarsystemstoowoomba-3",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-solarsystemstoowoomba-wSection_12"
+            },
+            {
+              "type": "text",
+              "cls": "o o-solarsystemstoowoomba-element_96",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Quality Solar Panels and Inverters"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-solarsystemstoowoomba-element_99",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Solar Panels"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-solarsystemstoowoomba-element_100",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Inverters"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "cls": "o o-solarsystemstoowoomba-element_98",
+              "src": "/assets/05ac27-REC-Solar-Logo-600px.png",
+              "alt": "",
+              "href": "/assets/REC-Solar-Logo-600px-lagebkbx.png"
+            },
+            {
+              "type": "image",
+              "cls": "o o-solarsystemstoowoomba-element_101",
+              "src": "/assets/47ad00-fronius-logo-vector.svg",
+              "alt": "",
+              "href": "/assets/fronius-logo-vector-lagexero.svg"
+            }
+          ]
+        },
+        {
+          "cls": "band b-solarsystemstoowoomba-4",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-solarsystemstoowoomba-group_32"
+            },
+            {
+              "type": "box",
+              "cls": "o o-solarsystemstoowoomba-group_31"
+            },
+            {
+              "type": "text",
+              "cls": "o o-solarsystemstoowoomba-element_104",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Did you know you can finance your new Solar Power System for $0 upfront?"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-solarsystemstoowoomba-element_102",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Get started now with a free assessment and quote"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "button",
+              "cls": "o o-solarsystemstoowoomba-element_105 btn",
+              "label": "Find out how",
+              "href": "https://brighte.com.au/homeowners/green-loan",
+              "target": "_blank"
+            },
+            {
+              "type": "button",
+              "cls": "o o-solarsystemstoowoomba-element_103 btn",
+              "label": "Contact Us",
+              "href": "/contact",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
