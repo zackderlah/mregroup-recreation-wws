@@ -1,6 +1,6 @@
 /* Generated from the live WebWave site's measured layout (webwave-to-astro.mjs). Layout only; copy lives in src/cms/content.json. */
-*{box-sizing:border-box}body{margin:0;background:rgb(255, 255, 255);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}.o p,.o h1,.o h2,.o h3,.o h4,.o h5,.o h6,.o ul,.o ol{margin:0}.o a{color:inherit}.o img{display:block}.band,.site-header,.site-footer{width:100%;overflow:visible}.menu-icon{display:none;background:none;border:0;padding:0;cursor:pointer}
-.o-h-group_57{display:block;position:absolute;top:0px;height:96px;left:0;width:100%;z-index:-99964;background-color:rgb(245, 245, 245)}
+*{box-sizing:border-box}body{margin:0;background:rgb(255, 255, 255);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}.o p,.o h1,.o h2,.o h3,.o h4,.o h5,.o h6,.o ul,.o ol{margin:0}.o a{color:inherit}.o img{display:block}.band,.site-header,.site-footer{width:100%;overflow:visible}.band-header,.band-footer{height:100%}.menu-icon{display:none;background:none;border:0;padding:0;cursor:pointer}
+.band-header{background-color:rgb(245, 245, 245)}
 .o-h-element_15{display:block;position:absolute;top:0px;height:96px;right:34.4px;left:auto;width:48px;z-index:39}
 .o-h-element_15 .menu-links{display:none}
 .o-h-element_15 .menu-icon{display:block;width:100%;height:100%}
@@ -12,7 +12,7 @@
 .o-h-element_32{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-h-element_32{display:flex;flex-direction:column;justify-content:center}
 .o-h-element_32 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:22.4px;line-height:26.4px;font-weight:400;color:rgb(255, 255, 255);text-align:right;margin-top:0px;margin-bottom:0px}
-.o-f-footerGroup_en{display:block;position:absolute;top:0px;height:251.2px;left:0;width:100%;z-index:-99995;background-color:rgb(51, 51, 51)}
+.band-footer{background-color:rgb(51, 51, 51)}
 .o-f-element_173{display:block;position:absolute;top:36.8px;height:53.6px;left:calc(50% + -436.8px);width:196.8px;z-index:9;background-color:rgb(255, 255, 255)}
 .o-f-element_173 img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .o-f-element_6{display:block;position:absolute;top:36.8px;height:154.4px;left:calc(50% + -240px);width:480px;z-index:8}
@@ -36,10 +36,11 @@
 .b-aboutus-1{display:block;position:relative;height:390.4px}
 .b-aboutus-2{display:block;position:relative;height:444.8px}
 .b-aboutus-3{display:block;position:relative;height:288px}
-.o-aboutus-element_141{display:block;position:absolute;top:0px;height:80px;left:0;width:100%;z-index:-99980;background-color:rgb(22, 93, 134)}
+.b-aboutus-0{background-color:rgb(22, 93, 134)}
 .o-aboutus-element_140{display:block;position:absolute;top:13.6px;height:46.4px;left:calc(50% + -224px);width:448px;z-index:21}
 .o-aboutus-element_140{padding:4px 4px 4px 4px;box-sizing:border-box}
 .o-aboutus-element_140 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:32px;line-height:38.4px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-aboutus-1{background-image:url('/assets/4b6225-plans-bg.webp');background-size:cover;background-position:50% 100%;background-repeat:no-repeat}
 .o-aboutus-element_142{display:block;position:absolute;top:0px;height:390.4px;left:34.4px;width:376px;z-index:18;background-color:rgb(241, 197, 14)}
 .o-aboutus-element_142{padding:16px 40px 0px 40px;box-sizing:border-box}
 .o-aboutus-element_142 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:27.2px;line-height:32px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -48,8 +49,6 @@
 .o-aboutus-element_142 > :nth-child(4){font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_142 > :nth-child(5){margin-top:0px;margin-bottom:0px;text-align:left;line-height:0}
 .o-aboutus-element_142 > :nth-child(5) img{display:inline-block;width:296px;height:241.6px}
-.o-aboutus-element_143{display:block;position:absolute;top:0px;height:390.4px;left:0;width:100%;z-index:-99983}
-.o-aboutus-element_143 img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}
 .o-aboutus-wSection_21{display:block;position:absolute;top:0px;height:404.8px;left:0;width:100%;z-index:-99998;background-color:rgb(245, 245, 245)}
 .o-aboutus-element_154{display:block;position:absolute;top:80px;height:244.8px;left:calc(50% + -345.6px);width:691.2px;z-index:15}
 .o-aboutus-element_154{padding:4px 4px 4px 4px;box-sizing:border-box}
@@ -78,18 +77,17 @@
 .b-batterystorage-2{display:block;position:relative;height:748.8px}
 .b-batterystorage-3{display:block;position:relative;height:663.2px}
 .b-batterystorage-4{display:block;position:relative;height:288px}
-.o-batterystorage-element_65{display:block;position:absolute;top:0px;height:80px;left:0;width:100%;z-index:-99975;background-color:rgb(22, 93, 134)}
+.b-batterystorage-0{background-color:rgb(22, 93, 134)}
 .o-batterystorage-element_64{display:block;position:absolute;top:13.6px;height:46.4px;left:calc(50% + -224px);width:448px;z-index:26}
 .o-batterystorage-element_64{padding:4px 4px 4px 4px;box-sizing:border-box}
 .o-batterystorage-element_64 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:32px;line-height:38.4px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-batterystorage-1{background-image:url('/assets/db2c20-ST10000-on-House.webp');background-size:cover;background-position:50% 71.5%;background-repeat:no-repeat}
 .o-batterystorage-element_66{display:block;position:absolute;top:0px;height:368px;left:34.4px;width:376px;z-index:23;background-color:rgb(241, 197, 14)}
 .o-batterystorage-element_66{padding:40px 40px 40px 40px;box-sizing:border-box}
 .o-batterystorage-element_66 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:27.2px;line-height:32px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-batterystorage-element_66 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-batterystorage-element_66 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
-.o-batterystorage-element_67{display:block;position:absolute;top:0px;height:368px;left:0;width:100%;z-index:-99978}
-.o-batterystorage-element_67 img{width:100%;height:100%;object-fit:cover;object-position:50% 71.5%}
-.o-batterystorage-wSection_14{display:block;position:absolute;top:0px;height:748.8px;left:0;width:100%;z-index:-99998;background-color:rgb(13, 36, 75)}
+.b-batterystorage-2{background-color:rgb(13, 36, 75)}
 .o-batterystorage-element_111{display:block;position:absolute;top:80px;height:163.2px;left:calc(50% + -460.8px);width:921.6px;z-index:20}
 .o-batterystorage-element_111{padding:0px 16px 16px 16px;box-sizing:border-box}
 .o-batterystorage-element_111 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:27.2px;line-height:32px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -169,17 +167,16 @@
 .b-electricalservices-1{display:block;position:relative;height:360px}
 .b-electricalservices-2{display:block;position:relative;height:461.6px}
 .b-electricalservices-3{display:block;position:relative;height:288px}
-.o-electricalservices-element_119{display:block;position:absolute;top:0px;height:80px;left:0;width:100%;z-index:-99971;background-color:rgb(22, 93, 134)}
+.b-electricalservices-0{background-color:rgb(22, 93, 134)}
 .o-electricalservices-element_118{display:block;position:absolute;top:13.6px;height:46.4px;left:calc(50% + -224px);width:448px;z-index:30}
 .o-electricalservices-element_118{padding:4px 4px 4px 4px;box-sizing:border-box}
 .o-electricalservices-element_118 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:32px;line-height:38.4px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-electricalservices-1{background-image:url('/assets/d4c02d-electrician-working-in-living-room-1-1920.webp');background-size:cover;background-position:50% 0%;background-repeat:no-repeat}
 .o-electricalservices-element_120{display:block;position:absolute;top:0px;height:360px;left:34.4px;width:376px;z-index:27;background-color:rgb(241, 197, 14)}
 .o-electricalservices-element_120{padding:80px 40px 40px 40px;box-sizing:border-box}
 .o-electricalservices-element_120 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:27.2px;line-height:32px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-electricalservices-element_120 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-electricalservices-element_120 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
-.o-electricalservices-element_121{display:block;position:absolute;top:0px;height:360px;left:0;width:100%;z-index:-99974}
-.o-electricalservices-element_121 img{width:100%;height:100%;object-fit:cover;object-position:50% 0%}
 .o-electricalservices-wSection_17{display:block;position:absolute;top:0px;height:421.6px;left:0;width:100%;z-index:-99998;background-color:rgb(245, 245, 245)}
 .o-electricalservices-group_40{display:block;position:absolute;top:64px;height:275.2px;left:calc(50% + -480px);width:272.8px;z-index:22;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 5.6px 8px 8px 0px}
 .o-electricalservices-group_41{display:block;position:absolute;top:64px;height:277.6px;left:calc(50% + -136px);width:272.8px;z-index:19;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 5.6px 8px 8px 0px}
@@ -250,7 +247,7 @@
 .o-home-element_171 img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .o-home-element_172{display:block;position:absolute;top:563.2px;height:41.6px;left:calc(50% + 156.8px);width:127.2px;z-index:31;background-color:rgb(255, 255, 255)}
 .o-home-element_172 img{width:100%;height:100%;object-fit:contain;object-position:51% 50%}
-.o-home-wSection_1{display:block;position:absolute;top:0px;height:542.4px;left:0;width:100%;z-index:-99997;background-color:rgb(225, 230, 225)}
+.b-home-1{background-color:rgb(225, 230, 225)}
 .o-home-group_4{display:block;position:absolute;top:80px;height:382.4px;left:calc(50% + -136px);width:272.8px;z-index:18;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 5.6px 8px 8px 0px}
 .o-home-group_3{display:block;position:absolute;top:84.8px;height:377.6px;left:calc(50% + -480px);width:272.8px;z-index:22;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 5.6px 8px 8px 0px}
 .o-home-group_5{display:block;position:absolute;top:84.8px;height:377.6px;left:calc(50% + 207.2px);width:272.8px;z-index:14;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 5.6px 8px 8px 0px}
@@ -284,8 +281,7 @@
 .o-home-element_27{display:flex;position:absolute;top:410.4px;height:36px;left:calc(50% + 265.6px);width:156px;z-index:15;background-color:rgb(22, 93, 134)}
 .o-home-element_27{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-home-element_27{font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(255, 255, 255);text-align:center;align-items:center;justify-content:center;text-decoration:none}
-.o-home-wSection_24{display:block;position:absolute;top:0px;height:519.2px;left:0;width:100%;z-index:-99996}
-.o-home-wSection_24 img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;position:absolute;inset:0}
+.b-home-2{background-image:url('/assets/7ecf95-1920_wnv3qq_img_51b84642afd1b9fae41c079cdc08c193.webp');background-size:cover;background-position:50% 50%;background-repeat:no-repeat}
 .o-home-element_170{display:block;position:absolute;top:64px;height:64px;left:calc(50% + -480px);width:960px;z-index:12}
 .o-home-element_170{padding:16px 16px 16px 16px;box-sizing:border-box}
 .o-home-element_170 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:27.2px;line-height:32px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -305,6 +301,7 @@
 .o-solarsystemstoowoomba-element_80{display:block;position:absolute;top:0px;height:70.4px;left:0;width:100%;z-index:38;background-color:rgb(22, 93, 134)}
 .o-solarsystemstoowoomba-element_80{padding:16px 0px 16px 0px;box-sizing:border-box}
 .o-solarsystemstoowoomba-element_80 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:32px;line-height:38.4px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-solarsystemstoowoomba-1{background-image:url('/assets/6ae942-shocked-woman-checking-utility-bills-2022-11-07-23-32-05-utc.webp');background-size:cover;background-position:50% 36.8%;background-repeat:no-repeat}
 .o-solarsystemstoowoomba-element_82{display:block;position:absolute;top:0px;height:360px;left:34.4px;width:376px;z-index:37;background-color:rgb(241, 197, 14)}
 .o-solarsystemstoowoomba-element_82{padding:40px 40px 40px 40px;box-sizing:border-box}
 .o-solarsystemstoowoomba-element_82 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:27.2px;line-height:32px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -312,9 +309,7 @@
 .o-solarsystemstoowoomba-element_82 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-solarsystemstoowoomba-element_82 > :nth-child(4){font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-solarsystemstoowoomba-element_82 > :nth-child(5){font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
-.o-solarsystemstoowoomba-element_83{display:block;position:absolute;top:0px;height:360px;left:0;width:100%;z-index:-99964}
-.o-solarsystemstoowoomba-element_83 img{width:100%;height:100%;object-fit:cover;object-position:50% 36.8%}
-.o-solarsystemstoowoomba-wSection_11{display:block;position:absolute;top:0px;height:682.4px;left:0;width:100%;z-index:-99998;background-color:rgb(245, 245, 245)}
+.b-solarsystemstoowoomba-2{background-color:rgb(245, 245, 245)}
 .o-solarsystemstoowoomba-element_95{display:block;position:absolute;top:80px;height:64px;left:0;width:100%;z-index:34}
 .o-solarsystemstoowoomba-element_95{padding:16px 16px 16px 16px;box-sizing:border-box}
 .o-solarsystemstoowoomba-element_95 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:27.2px;line-height:32px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -376,7 +371,7 @@
 .site-footer.f-solarsystemstoowoomba{height:251.2px}
 .site-footer{position:relative}
 @media (max-width: 1199px){
-.o-h-group_57{display:block;position:absolute;top:0px;height:100px;left:0;width:100%;z-index:-99964;background-color:rgb(245, 245, 245)}
+.band-header{background-color:rgb(245, 245, 245)}
 .o-h-element_15{display:block;position:absolute;top:0px;height:100px;right:31px;left:auto;width:50px;z-index:39}
 .o-h-element_15 .menu-links{display:none}
 .o-h-element_15 .menu-icon{display:block;width:100%;height:100%}
@@ -388,7 +383,7 @@
 .o-h-element_32{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-h-element_32{display:flex;flex-direction:column;justify-content:center}
 .o-h-element_32 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:400;color:rgb(255, 255, 255);text-align:right;margin-top:0px;margin-bottom:0px}
-.o-f-footerGroup_en{display:block;position:absolute;top:0px;height:309px;left:0;width:100%;z-index:-99995;background-color:rgb(51, 51, 51)}
+.band-footer{background-color:rgb(51, 51, 51)}
 .o-f-element_173{display:block;position:absolute;top:46px;height:49px;left:calc(50% + -364px);width:180px;z-index:9;background-color:rgb(255, 255, 255)}
 .o-f-element_173 img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .o-f-element_6{display:block;position:absolute;top:46px;height:188px;left:calc(50% + -182px);width:364px;z-index:8}
@@ -412,10 +407,11 @@
 .b-aboutus-1{display:block;position:relative;height:821px}
 .b-aboutus-2{display:block;position:relative;height:397px}
 .b-aboutus-3{display:block;position:relative;height:426px}
-.o-aboutus-element_141{display:block;position:absolute;top:0px;height:75px;left:0;width:100%;z-index:-99980;background-color:rgb(22, 93, 134)}
+.b-aboutus-0{background-color:rgb(22, 93, 134)}
 .o-aboutus-element_140{display:block;position:absolute;top:12px;height:50px;left:calc(50% + -384px);width:768px;z-index:21}
 .o-aboutus-element_140{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-aboutus-element_140 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-aboutus-1{background-image:url('/assets/4b6225-plans-bg.webp');background-size:cover;background-position:50% 100%;background-repeat:no-repeat}
 .o-aboutus-element_142{display:block;position:absolute;top:300px;height:521px;left:0;width:100%;z-index:18;background-color:rgb(241, 197, 14)}
 .o-aboutus-element_142{padding:50px 50px 0px 50px;box-sizing:border-box}
 .o-aboutus-element_142 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -424,8 +420,6 @@
 .o-aboutus-element_142 > :nth-child(4){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_142 > :nth-child(5){margin-top:0px;margin-bottom:0px;text-align:center;line-height:0}
 .o-aboutus-element_142 > :nth-child(5) img{display:inline-block;width:462px;height:377px}
-.o-aboutus-element_143{display:block;position:absolute;top:0px;height:300px;left:0;width:100%;z-index:-99983}
-.o-aboutus-element_143 img{width:100%;height:100%;object-fit:cover;object-position:50% 72.8%}
 .o-aboutus-wSection_21{display:block;position:absolute;top:0px;height:347px;left:0;width:100%;z-index:-99998;background-color:rgb(245, 245, 245)}
 .o-aboutus-element_154{display:block;position:absolute;top:50px;height:247px;left:calc(50% + -410px);width:819px;z-index:15}
 .o-aboutus-element_154{padding:5px 5px 5px 5px;box-sizing:border-box}
@@ -454,18 +448,17 @@
 .b-batterystorage-2{display:block;position:relative;height:705px}
 .b-batterystorage-3{display:block;position:relative;height:1173px}
 .b-batterystorage-4{display:block;position:relative;height:426px}
-.o-batterystorage-element_65{display:block;position:absolute;top:0px;height:75px;left:0;width:100%;z-index:-99975;background-color:rgb(22, 93, 134)}
+.b-batterystorage-0{background-color:rgb(22, 93, 134)}
 .o-batterystorage-element_64{display:block;position:absolute;top:12px;height:50px;left:calc(50% + -384px);width:768px;z-index:26}
 .o-batterystorage-element_64{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-batterystorage-element_64 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-batterystorage-1{background-image:url('/assets/db2c20-ST10000-on-House.webp');background-size:cover;background-position:50% 71.5%;background-repeat:no-repeat}
 .o-batterystorage-element_66{display:block;position:absolute;top:300px;height:209px;left:0;width:100%;z-index:23;background-color:rgb(241, 197, 14)}
 .o-batterystorage-element_66{padding:50px 20px 50px 20px;box-sizing:border-box}
 .o-batterystorage-element_66 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-batterystorage-element_66 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-batterystorage-element_66 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
-.o-batterystorage-element_67{display:block;position:absolute;top:0px;height:300px;left:0;width:100%;z-index:-99978}
-.o-batterystorage-element_67 img{width:100%;height:100%;object-fit:cover;object-position:50% 72.8%}
-.o-batterystorage-wSection_14{display:block;position:absolute;top:0px;height:705px;left:0;width:100%;z-index:-99998;background-color:rgb(13, 36, 75)}
+.b-batterystorage-2{background-color:rgb(13, 36, 75)}
 .o-batterystorage-element_111{display:block;position:absolute;top:50px;height:186px;left:calc(50% + -461px);width:922px;z-index:20}
 .o-batterystorage-element_111{padding:0px 20px 20px 20px;box-sizing:border-box}
 .o-batterystorage-element_111 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -545,17 +538,16 @@
 .b-electricalservices-1{display:block;position:relative;height:490px}
 .b-electricalservices-2{display:block;position:relative;height:1456px}
 .b-electricalservices-3{display:block;position:relative;height:476px}
-.o-electricalservices-element_119{display:block;position:absolute;top:0px;height:75px;left:0;width:100%;z-index:-99971;background-color:rgb(22, 93, 134)}
+.b-electricalservices-0{background-color:rgb(22, 93, 134)}
 .o-electricalservices-element_118{display:block;position:absolute;top:12px;height:50px;left:calc(50% + -384px);width:768px;z-index:30}
 .o-electricalservices-element_118{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-electricalservices-element_118 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-electricalservices-1{background-image:url('/assets/d4c02d-electrician-working-in-living-room-1-1920.webp');background-size:cover;background-position:50% 0%;background-repeat:no-repeat}
 .o-electricalservices-element_120{display:block;position:absolute;top:300px;height:190px;left:0;width:100%;z-index:27;background-color:rgb(241, 197, 14)}
 .o-electricalservices-element_120{padding:50px 50px 50px 50px;box-sizing:border-box}
 .o-electricalservices-element_120 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-electricalservices-element_120 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-electricalservices-element_120 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
-.o-electricalservices-element_121{display:block;position:absolute;top:0px;height:300px;left:0;width:100%;z-index:-99974}
-.o-electricalservices-element_121 img{width:100%;height:100%;object-fit:cover;object-position:50% 72.8%}
 .o-electricalservices-wSection_17{display:block;position:absolute;top:0px;height:1356px;left:0;width:100%;z-index:-99998;background-color:rgb(245, 245, 245)}
 .o-electricalservices-group_40{display:block;position:absolute;top:80px;height:319px;left:calc(50% + -250px);width:500px;z-index:22;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
 .o-electricalservices-group_41{display:block;position:absolute;top:507px;height:322px;left:calc(50% + -250px);width:500px;z-index:19;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
@@ -626,7 +618,7 @@
 .o-home-element_171 img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .o-home-element_172{display:block;position:absolute;top:668px;height:52px;left:calc(50% + 199px);width:148px;z-index:31;background-color:rgb(255, 255, 255)}
 .o-home-element_172 img{width:100%;height:100%;object-fit:contain;object-position:50% 50%}
-.o-home-wSection_1{display:block;position:absolute;top:0px;height:1544px;left:0;width:100%;z-index:-99997;background-color:rgb(225, 230, 225)}
+.b-home-1{background-color:rgb(225, 230, 225)}
 .o-home-group_4{display:block;position:absolute;top:594px;height:367px;left:calc(50% + -250px);width:500px;z-index:18;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
 .o-home-group_3{display:block;position:absolute;top:100px;height:386px;left:calc(50% + -250px);width:500px;z-index:22;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
 .o-home-group_5{display:block;position:absolute;top:1069px;height:375px;left:calc(50% + -250px);width:500px;z-index:14;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
@@ -660,8 +652,7 @@
 .o-home-element_27{display:flex;position:absolute;top:1379px;height:45px;left:calc(50% + -161px);width:323px;z-index:15;background-color:rgb(22, 93, 134)}
 .o-home-element_27{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-home-element_27{font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(255, 255, 255);text-align:center;align-items:center;justify-content:center;text-decoration:none}
-.o-home-wSection_24{display:block;position:absolute;top:0px;height:642px;left:0;width:100%;z-index:-99996}
-.o-home-wSection_24 img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;position:absolute;inset:0}
+.b-home-2{background-image:url('/assets/7ecf95-1920_wnv3qq_img_51b84642afd1b9fae41c079cdc08c193.webp');background-size:cover;background-position:50% 50%;background-repeat:no-repeat}
 .o-home-element_170{display:block;position:absolute;top:80px;height:73px;left:calc(50% + -384px);width:768px;z-index:12}
 .o-home-element_170{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_170 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -681,6 +672,7 @@
 .o-solarsystemstoowoomba-element_80{display:block;position:absolute;top:0px;height:80px;left:0;width:100%;z-index:38;background-color:rgb(22, 93, 134)}
 .o-solarsystemstoowoomba-element_80{padding:20px 0px 20px 0px;box-sizing:border-box}
 .o-solarsystemstoowoomba-element_80 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-solarsystemstoowoomba-1{background-image:url('/assets/6ae942-shocked-woman-checking-utility-bills-2022-11-07-23-32-05-utc.webp');background-size:cover;background-position:50% 36.8%;background-repeat:no-repeat}
 .o-solarsystemstoowoomba-element_82{display:block;position:absolute;top:350px;height:247px;left:0;width:100%;z-index:37;background-color:rgb(241, 197, 14)}
 .o-solarsystemstoowoomba-element_82{padding:50px 50px 50px 50px;box-sizing:border-box}
 .o-solarsystemstoowoomba-element_82 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -688,9 +680,7 @@
 .o-solarsystemstoowoomba-element_82 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-solarsystemstoowoomba-element_82 > :nth-child(4){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-solarsystemstoowoomba-element_82 > :nth-child(5){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
-.o-solarsystemstoowoomba-element_83{display:block;position:absolute;top:0px;height:350px;left:0;width:100%;z-index:-99964}
-.o-solarsystemstoowoomba-element_83 img{width:100%;height:100%;object-fit:cover;object-position:50% 40.5%}
-.o-solarsystemstoowoomba-wSection_11{display:block;position:absolute;top:0px;height:692px;left:0;width:100%;z-index:-99998;background-color:rgb(245, 245, 245)}
+.b-solarsystemstoowoomba-2{background-color:rgb(245, 245, 245)}
 .o-solarsystemstoowoomba-element_95{display:block;position:absolute;top:50px;height:80px;left:0;width:100%;z-index:34}
 .o-solarsystemstoowoomba-element_95{padding:20px 10px 20px 10px;box-sizing:border-box}
 .o-solarsystemstoowoomba-element_95 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -753,7 +743,7 @@
 .site-footer{position:relative}
 }
 @media (max-width: 1023px){
-.o-h-group_57{display:block;position:absolute;top:0px;height:100px;left:0;width:100%;z-index:-99964;background-color:rgb(245, 245, 245)}
+.band-header{background-color:rgb(245, 245, 245)}
 .o-h-element_15{display:block;position:absolute;top:0px;height:100px;right:23px;left:auto;width:50px;z-index:39}
 .o-h-element_15 .menu-links{display:none}
 .o-h-element_15 .menu-icon{display:block;width:100%;height:100%}
@@ -765,7 +755,7 @@
 .o-h-element_32{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-h-element_32{display:flex;flex-direction:column;justify-content:center}
 .o-h-element_32 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:400;color:rgb(255, 255, 255);text-align:right;margin-top:0px;margin-bottom:0px}
-.o-f-footerGroup_en{display:block;position:absolute;top:0px;height:309px;left:0;width:100%;z-index:-99995;background-color:rgb(51, 51, 51)}
+.band-footer{background-color:rgb(51, 51, 51)}
 .o-f-element_173{display:block;position:absolute;top:46px;height:49px;left:20px;width:180px;z-index:9;background-color:rgb(255, 255, 255)}
 .o-f-element_173 img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .o-f-element_6{display:block;position:absolute;top:46px;height:188px;left:calc(50% + -182px);width:364px;z-index:8}
@@ -789,10 +779,11 @@
 .b-aboutus-1{display:block;position:relative;height:735px}
 .b-aboutus-2{display:block;position:relative;height:454px}
 .b-aboutus-3{display:block;position:relative;height:426px}
-.o-aboutus-element_141{display:block;position:absolute;top:0px;height:75px;left:0;width:100%;z-index:-99980;background-color:rgb(22, 93, 134)}
+.b-aboutus-0{background-color:rgb(22, 93, 134)}
 .o-aboutus-element_140{display:block;position:absolute;top:12px;height:50px;left:0;width:100%;z-index:21}
 .o-aboutus-element_140{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-aboutus-element_140 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-aboutus-1{background-image:url('/assets/4b6225-plans-bg.webp');background-size:cover;background-position:50% 100%;background-repeat:no-repeat}
 .o-aboutus-element_142{display:block;position:absolute;top:300px;height:435px;left:0;width:100%;z-index:18;background-color:rgb(241, 197, 14)}
 .o-aboutus-element_142{padding:50px 50px 0px 50px;box-sizing:border-box}
 .o-aboutus-element_142 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -801,8 +792,6 @@
 .o-aboutus-element_142 > :nth-child(4){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_142 > :nth-child(5){margin-top:0px;margin-bottom:0px;text-align:center;line-height:0}
 .o-aboutus-element_142 > :nth-child(5) img{display:inline-block;width:334px;height:272px}
-.o-aboutus-element_143{display:block;position:absolute;top:0px;height:300px;left:0;width:100%;z-index:-99983}
-.o-aboutus-element_143 img{width:100%;height:100%;object-fit:cover;object-position:50% 72.7%}
 .o-aboutus-wSection_21{display:block;position:absolute;top:0px;height:404px;left:0;width:100%;z-index:-99998;background-color:rgb(245, 245, 245)}
 .o-aboutus-element_154{display:block;position:absolute;top:50px;height:304px;left:calc(50% + -307px);width:614px;z-index:15}
 .o-aboutus-element_154{padding:5px 5px 5px 5px;box-sizing:border-box}
@@ -831,18 +820,17 @@
 .b-batterystorage-2{display:block;position:relative;height:647px}
 .b-batterystorage-3{display:block;position:relative;height:1173px}
 .b-batterystorage-4{display:block;position:relative;height:426px}
-.o-batterystorage-element_65{display:block;position:absolute;top:0px;height:75px;left:0;width:100%;z-index:-99975;background-color:rgb(22, 93, 134)}
+.b-batterystorage-0{background-color:rgb(22, 93, 134)}
 .o-batterystorage-element_64{display:block;position:absolute;top:12px;height:50px;left:0;width:100%;z-index:26}
 .o-batterystorage-element_64{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-batterystorage-element_64 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-batterystorage-1{background-image:url('/assets/db2c20-ST10000-on-House.webp');background-size:cover;background-position:50% 71.5%;background-repeat:no-repeat}
 .o-batterystorage-element_66{display:block;position:absolute;top:300px;height:228px;left:0;width:100%;z-index:23;background-color:rgb(241, 197, 14)}
 .o-batterystorage-element_66{padding:50px 20px 50px 20px;box-sizing:border-box}
 .o-batterystorage-element_66 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-batterystorage-element_66 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-batterystorage-element_66 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
-.o-batterystorage-element_67{display:block;position:absolute;top:0px;height:300px;left:0;width:100%;z-index:-99978}
-.o-batterystorage-element_67 img{width:100%;height:100%;object-fit:cover;object-position:50% 72.8%}
-.o-batterystorage-wSection_14{display:block;position:absolute;top:0px;height:647px;left:0;width:100%;z-index:-99998;background-color:rgb(13, 36, 75)}
+.b-batterystorage-2{background-color:rgb(13, 36, 75)}
 .o-batterystorage-element_111{display:block;position:absolute;top:50px;height:224px;left:calc(50% + -346px);width:691px;z-index:20}
 .o-batterystorage-element_111{padding:0px 20px 20px 20px;box-sizing:border-box}
 .o-batterystorage-element_111 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -922,17 +910,16 @@
 .b-electricalservices-1{display:block;position:relative;height:509px}
 .b-electricalservices-2{display:block;position:relative;height:1456px}
 .b-electricalservices-3{display:block;position:relative;height:476px}
-.o-electricalservices-element_119{display:block;position:absolute;top:0px;height:75px;left:0;width:100%;z-index:-99971;background-color:rgb(22, 93, 134)}
+.b-electricalservices-0{background-color:rgb(22, 93, 134)}
 .o-electricalservices-element_118{display:block;position:absolute;top:12px;height:50px;left:0;width:100%;z-index:30}
 .o-electricalservices-element_118{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-electricalservices-element_118 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-electricalservices-1{background-image:url('/assets/d4c02d-electrician-working-in-living-room-1-1920.webp');background-size:cover;background-position:50% 0%;background-repeat:no-repeat}
 .o-electricalservices-element_120{display:block;position:absolute;top:300px;height:209px;left:0;width:100%;z-index:27;background-color:rgb(241, 197, 14)}
 .o-electricalservices-element_120{padding:50px 50px 50px 50px;box-sizing:border-box}
 .o-electricalservices-element_120 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-electricalservices-element_120 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-electricalservices-element_120 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
-.o-electricalservices-element_121{display:block;position:absolute;top:0px;height:300px;left:0;width:100%;z-index:-99974}
-.o-electricalservices-element_121 img{width:100%;height:100%;object-fit:cover;object-position:50% 72.6%}
 .o-electricalservices-wSection_17{display:block;position:absolute;top:0px;height:1356px;left:0;width:100%;z-index:-99998;background-color:rgb(245, 245, 245)}
 .o-electricalservices-group_40{display:block;position:absolute;top:80px;height:319px;left:calc(50% + -250px);width:500px;z-index:22;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
 .o-electricalservices-group_41{display:block;position:absolute;top:507px;height:322px;left:calc(50% + -250px);width:500px;z-index:19;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
@@ -1003,7 +990,7 @@
 .o-home-element_171 img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .o-home-element_172{display:block;position:absolute;top:668px;height:52px;right:37px;left:auto;width:148px;z-index:31;background-color:rgb(255, 255, 255)}
 .o-home-element_172 img{width:100%;height:100%;object-fit:contain;object-position:50% 50%}
-.o-home-wSection_1{display:block;position:absolute;top:0px;height:1544px;left:0;width:100%;z-index:-99997;background-color:rgb(225, 230, 225)}
+.b-home-1{background-color:rgb(225, 230, 225)}
 .o-home-group_4{display:block;position:absolute;top:594px;height:367px;left:calc(50% + -250px);width:500px;z-index:18;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
 .o-home-group_3{display:block;position:absolute;top:100px;height:386px;left:calc(50% + -250px);width:500px;z-index:22;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
 .o-home-group_5{display:block;position:absolute;top:1069px;height:375px;left:calc(50% + -250px);width:500px;z-index:14;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
@@ -1037,8 +1024,7 @@
 .o-home-element_27{display:flex;position:absolute;top:1379px;height:45px;left:calc(50% + -161px);width:323px;z-index:15;background-color:rgb(22, 93, 134)}
 .o-home-element_27{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-home-element_27{font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(255, 255, 255);text-align:center;align-items:center;justify-content:center;text-decoration:none}
-.o-home-wSection_24{display:block;position:absolute;top:0px;height:642px;left:0;width:100%;z-index:-99996}
-.o-home-wSection_24 img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;position:absolute;inset:0}
+.b-home-2{background-image:url('/assets/7ecf95-1920_wnv3qq_img_51b84642afd1b9fae41c079cdc08c193.webp');background-size:cover;background-position:50% 50%;background-repeat:no-repeat}
 .o-home-element_170{display:block;position:absolute;top:80px;height:73px;left:0;width:100%;z-index:12}
 .o-home-element_170{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_170 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -1058,6 +1044,7 @@
 .o-solarsystemstoowoomba-element_80{display:block;position:absolute;top:0px;height:80px;left:0;width:100%;z-index:38;background-color:rgb(22, 93, 134)}
 .o-solarsystemstoowoomba-element_80{padding:20px 0px 20px 0px;box-sizing:border-box}
 .o-solarsystemstoowoomba-element_80 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-solarsystemstoowoomba-1{background-image:url('/assets/6ae942-shocked-woman-checking-utility-bills-2022-11-07-23-32-05-utc.webp');background-size:cover;background-position:50% 36.8%;background-repeat:no-repeat}
 .o-solarsystemstoowoomba-element_82{display:block;position:absolute;top:350px;height:266px;left:0;width:100%;z-index:37;background-color:rgb(241, 197, 14)}
 .o-solarsystemstoowoomba-element_82{padding:50px 50px 50px 50px;box-sizing:border-box}
 .o-solarsystemstoowoomba-element_82 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -1065,9 +1052,7 @@
 .o-solarsystemstoowoomba-element_82 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-solarsystemstoowoomba-element_82 > :nth-child(4){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-solarsystemstoowoomba-element_82 > :nth-child(5){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
-.o-solarsystemstoowoomba-element_83{display:block;position:absolute;top:0px;height:350px;left:0;width:100%;z-index:-99964}
-.o-solarsystemstoowoomba-element_83 img{width:100%;height:100%;object-fit:cover;object-position:50% 40.5%}
-.o-solarsystemstoowoomba-wSection_11{display:block;position:absolute;top:0px;height:693px;left:0;width:100%;z-index:-99998;background-color:rgb(245, 245, 245)}
+.b-solarsystemstoowoomba-2{background-color:rgb(245, 245, 245)}
 .o-solarsystemstoowoomba-element_95{display:block;position:absolute;top:50px;height:80px;left:0;width:100%;z-index:34}
 .o-solarsystemstoowoomba-element_95{padding:20px 10px 20px 10px;box-sizing:border-box}
 .o-solarsystemstoowoomba-element_95 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -1130,7 +1115,7 @@
 .site-footer{position:relative}
 }
 @media (max-width: 767px){
-.o-h-group_57{display:block;position:absolute;top:0px;height:60px;left:0;width:100%;z-index:-99964;background-color:rgb(245, 245, 245)}
+.band-header{background-color:rgb(245, 245, 245)}
 .o-h-element_15{display:block;position:absolute;top:0px;height:60px;right:8px;left:auto;width:40px;z-index:39}
 .o-h-element_15 .menu-links{display:none}
 .o-h-element_15 .menu-icon{display:block;width:100%;height:100%}
@@ -1142,7 +1127,7 @@
 .o-h-element_32{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-h-element_32{display:flex;flex-direction:column;justify-content:center}
 .o-h-element_32 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:22px;line-height:26px;font-weight:400;color:rgb(255, 255, 255);text-align:right;margin-top:0px;margin-bottom:0px}
-.o-f-footerGroup_en{display:block;position:absolute;top:0px;height:374px;left:0;width:100%;z-index:-99995;background-color:rgb(51, 51, 51)}
+.band-footer{background-color:rgb(51, 51, 51)}
 .o-f-element_173{display:block;position:absolute;top:226px;height:40px;left:49px;width:120px;z-index:9;background-color:rgb(255, 255, 255)}
 .o-f-element_173 img{width:100%;height:100%;object-fit:contain;object-position:50% 57%}
 .o-f-element_6{display:block;position:absolute;top:46px;height:180px;left:calc(50% + -160px);width:320px;z-index:8}
@@ -1166,10 +1151,11 @@
 .b-aboutus-1{display:block;position:relative;height:583px}
 .b-aboutus-2{display:block;position:relative;height:588px}
 .b-aboutus-3{display:block;position:relative;height:527px}
-.o-aboutus-element_141{display:block;position:absolute;top:0px;height:59px;left:0;width:100%;z-index:-99980;background-color:rgb(22, 93, 134)}
+.b-aboutus-0{background-color:rgb(22, 93, 134)}
 .o-aboutus-element_140{display:block;position:absolute;top:6px;height:43px;left:calc(50% + -160px);width:320px;z-index:21}
 .o-aboutus-element_140{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-aboutus-element_140 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-aboutus-1{background-image:url('/assets/4b6225-plans-bg.webp');background-size:cover;background-position:50% 100%;background-repeat:no-repeat}
 .o-aboutus-element_142{display:block;position:absolute;top:200px;height:383px;left:0;width:100%;z-index:18;background-color:rgb(241, 197, 14)}
 .o-aboutus-element_142{padding:30px 20px 0px 20px;box-sizing:border-box}
 .o-aboutus-element_142 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:26px;line-height:31px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1178,8 +1164,6 @@
 .o-aboutus-element_142 > :nth-child(4){font-family:"DM Sans", sans-serif;font-size:15px;line-height:18px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_142 > :nth-child(5){margin-top:0px;margin-bottom:0px;text-align:center;line-height:0}
 .o-aboutus-element_142 > :nth-child(5) img{display:inline-block;width:280px;height:228px}
-.o-aboutus-element_143{display:block;position:absolute;top:0px;height:200px;left:0;width:100%;z-index:-99983}
-.o-aboutus-element_143 img{width:100%;height:100%;object-fit:cover;object-position:50% 78.9%}
 .o-aboutus-wSection_21{display:block;position:absolute;top:0px;height:558px;left:0;width:100%;z-index:-99998;background-color:rgb(245, 245, 245)}
 .o-aboutus-element_154{display:block;position:absolute;top:50px;height:458px;left:calc(50% + -175px);width:351px;z-index:15}
 .o-aboutus-element_154{padding:5px 5px 5px 5px;box-sizing:border-box}
@@ -1208,18 +1192,17 @@
 .b-batterystorage-2{display:block;position:relative;height:629px}
 .b-batterystorage-3{display:block;position:relative;height:1455px}
 .b-batterystorage-4{display:block;position:relative;height:501px}
-.o-batterystorage-element_65{display:block;position:absolute;top:0px;height:59px;left:0;width:100%;z-index:-99975;background-color:rgb(22, 93, 134)}
+.b-batterystorage-0{background-color:rgb(22, 93, 134)}
 .o-batterystorage-element_64{display:block;position:absolute;top:8px;height:43px;left:calc(50% + -160px);width:320px;z-index:26}
 .o-batterystorage-element_64{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-batterystorage-element_64 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-batterystorage-1{background-image:url('/assets/db2c20-ST10000-on-House.webp');background-size:cover;background-position:50% 71.5%;background-repeat:no-repeat}
 .o-batterystorage-element_66{display:block;position:absolute;top:200px;height:266px;left:0;width:100%;z-index:23;background-color:rgb(241, 197, 14)}
 .o-batterystorage-element_66{padding:30px 20px 30px 20px;box-sizing:border-box}
 .o-batterystorage-element_66 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:26px;line-height:31px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-batterystorage-element_66 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:15px;line-height:18px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-batterystorage-element_66 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:15px;line-height:18px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
-.o-batterystorage-element_67{display:block;position:absolute;top:0px;height:200px;left:0;width:100%;z-index:-99978}
-.o-batterystorage-element_67 img{width:100%;height:100%;object-fit:cover;object-position:50% 80%}
-.o-batterystorage-wSection_14{display:block;position:absolute;top:0px;height:629px;left:0;width:100%;z-index:-99998;background-color:rgb(13, 36, 75)}
+.b-batterystorage-2{background-color:rgb(13, 36, 75)}
 .o-batterystorage-element_111{display:block;position:absolute;top:50px;height:339px;left:calc(50% + -183px);width:367px;z-index:20}
 .o-batterystorage-element_111{padding:0px 20px 20px 20px;box-sizing:border-box}
 .o-batterystorage-element_111 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:26px;line-height:31px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -1299,17 +1282,16 @@
 .b-electricalservices-1{display:block;position:relative;height:399px}
 .b-electricalservices-2{display:block;position:relative;height:1189px}
 .b-electricalservices-3{display:block;position:relative;height:527px}
-.o-electricalservices-element_119{display:block;position:absolute;top:0px;height:59px;left:0;width:100%;z-index:-99971;background-color:rgb(22, 93, 134)}
+.b-electricalservices-0{background-color:rgb(22, 93, 134)}
 .o-electricalservices-element_118{display:block;position:absolute;top:16px;height:43px;left:calc(50% + -160px);width:320px;z-index:30}
 .o-electricalservices-element_118{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-electricalservices-element_118 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-electricalservices-1{background-image:url('/assets/d4c02d-electrician-working-in-living-room-1-1920.webp');background-size:cover;background-position:50% 0%;background-repeat:no-repeat}
 .o-electricalservices-element_120{display:block;position:absolute;top:200px;height:199px;left:0;width:100%;z-index:27;background-color:rgb(241, 197, 14)}
 .o-electricalservices-element_120{padding:30px 20px 30px 20px;box-sizing:border-box}
 .o-electricalservices-element_120 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:26px;line-height:31px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-electricalservices-element_120 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:15px;line-height:18px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-electricalservices-element_120 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:15px;line-height:18px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
-.o-electricalservices-element_121{display:block;position:absolute;top:0px;height:200px;left:0;width:100%;z-index:-99974}
-.o-electricalservices-element_121 img{width:100%;height:100%;object-fit:cover;object-position:50% 78.3%}
 .o-electricalservices-wSection_17{display:block;position:absolute;top:0px;height:1159px;left:0;width:100%;z-index:-99998;background-color:rgb(245, 245, 245)}
 .o-electricalservices-group_40{display:block;position:absolute;top:30px;height:305px;left:calc(50% + -160px);width:320px;z-index:22;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
 .o-electricalservices-group_41{display:block;position:absolute;top:415px;height:309px;left:calc(50% + -160px);width:320px;z-index:19;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
@@ -1380,7 +1362,7 @@
 .o-home-element_171 img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .o-home-element_172{display:block;position:absolute;top:611px;height:52px;left:calc(50% + -90px);width:180px;z-index:31;background-color:rgb(255, 255, 255)}
 .o-home-element_172 img{width:100%;height:100%;object-fit:contain;object-position:50% 50%}
-.o-home-wSection_1{display:block;position:absolute;top:0px;height:1607px;left:0;width:100%;z-index:-99997;background-color:rgb(225, 230, 225)}
+.b-home-1{background-color:rgb(225, 230, 225)}
 .o-home-group_4{display:block;position:absolute;top:593px;height:421px;left:calc(50% + -160px);width:320px;z-index:18;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
 .o-home-group_3{display:block;position:absolute;top:100px;height:413px;left:calc(50% + -160px);width:320px;z-index:22;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
 .o-home-group_5{display:block;position:absolute;top:1094px;height:413px;left:calc(50% + -160px);width:320px;z-index:14;background-color:rgb(255, 255, 255);box-shadow:rgba(102, 102, 102, 0.5) 7px 10px 10px 0px}
@@ -1414,8 +1396,7 @@
 .o-home-element_27{display:flex;position:absolute;top:1442px;height:45px;left:calc(50% + -90px);width:180px;z-index:15;background-color:rgb(22, 93, 134)}
 .o-home-element_27{padding:0px 0px 0px 0px;box-sizing:border-box}
 .o-home-element_27{font-family:"DM Sans", sans-serif;font-size:15px;line-height:18px;font-weight:400;color:rgb(255, 255, 255);text-align:center;align-items:center;justify-content:center;text-decoration:none}
-.o-home-wSection_24{display:block;position:absolute;top:0px;height:540px;left:0;width:100%;z-index:-99996}
-.o-home-wSection_24 img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;position:absolute;inset:0}
+.b-home-2{background-image:url('/assets/7ecf95-1920_wnv3qq_img_51b84642afd1b9fae41c079cdc08c193.webp');background-size:cover;background-position:50% 50%;background-repeat:no-repeat}
 .o-home-element_170{display:block;position:absolute;top:30px;height:71px;left:calc(50% + -160px);width:320px;z-index:12}
 .o-home-element_170{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_170 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:26px;line-height:31px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -1435,6 +1416,7 @@
 .o-solarsystemstoowoomba-element_80{display:block;position:absolute;top:0px;height:73px;left:0;width:100%;z-index:38;background-color:rgb(22, 93, 134)}
 .o-solarsystemstoowoomba-element_80{padding:20px 0px 20px 0px;box-sizing:border-box}
 .o-solarsystemstoowoomba-element_80 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
+.b-solarsystemstoowoomba-1{background-image:url('/assets/6ae942-shocked-woman-checking-utility-bills-2022-11-07-23-32-05-utc.webp');background-size:cover;background-position:50% 36.8%;background-repeat:no-repeat}
 .o-solarsystemstoowoomba-element_82{display:block;position:absolute;top:200px;height:300px;left:0;width:100%;z-index:37;background-color:rgb(241, 197, 14)}
 .o-solarsystemstoowoomba-element_82{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-solarsystemstoowoomba-element_82 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:26px;line-height:31px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
@@ -1442,9 +1424,7 @@
 .o-solarsystemstoowoomba-element_82 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:15px;line-height:18px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-solarsystemstoowoomba-element_82 > :nth-child(4){font-family:"DM Sans", sans-serif;font-size:15px;line-height:18px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
 .o-solarsystemstoowoomba-element_82 > :nth-child(5){font-family:"DM Sans", sans-serif;font-size:15px;line-height:18px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
-.o-solarsystemstoowoomba-element_83{display:block;position:absolute;top:0px;height:200px;left:0;width:100%;z-index:-99964}
-.o-solarsystemstoowoomba-element_83 img{width:100%;height:100%;object-fit:cover;object-position:50% 0%}
-.o-solarsystemstoowoomba-wSection_11{display:block;position:absolute;top:0px;height:1627px;left:0;width:100%;z-index:-99998;background-color:rgb(245, 245, 245)}
+.b-solarsystemstoowoomba-2{background-color:rgb(245, 245, 245)}
 .o-solarsystemstoowoomba-element_95{display:block;position:absolute;top:50px;height:80px;left:0;width:100%;z-index:34}
 .o-solarsystemstoowoomba-element_95{padding:20px 4px 20px 4px;box-sizing:border-box}
 .o-solarsystemstoowoomba-element_95 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:26px;line-height:31px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}

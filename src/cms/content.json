@@ -3,10 +3,6 @@
     "name": "MRE Electrical",
     "header": [
       {
-        "type": "box",
-        "cls": "o o-h-group_57"
-      },
-      {
         "type": "menu",
         "cls": "o o-h-element_15",
         "items": [
@@ -67,10 +63,6 @@
       }
     ],
     "footer": [
-      {
-        "type": "box",
-        "cls": "o o-f-footerGroup_en"
-      },
       {
         "type": "image",
         "cls": "o o-f-element_173",
@@ -221,10 +213,6 @@
           "cls": "band b-aboutus-0",
           "objects": [
             {
-              "type": "box",
-              "cls": "o o-aboutus-element_141"
-            },
-            {
               "type": "text",
               "cls": "o o-aboutus-element_140",
               "blocks": [
@@ -287,12 +275,6 @@
                   "src": "/assets/08cac1-Brian-About-Transparent-Cropped-lb1fuqmc.png"
                 }
               ]
-            },
-            {
-              "type": "image",
-              "cls": "o o-aboutus-element_143",
-              "src": "/assets/4b6225-plans-bg.webp",
-              "alt": "About MRE Electrical Toowoomba"
             }
           ]
         },
@@ -427,10 +409,6 @@
           "cls": "band b-batterystorage-0",
           "objects": [
             {
-              "type": "box",
-              "cls": "o o-batterystorage-element_65"
-            },
-            {
               "type": "text",
               "cls": "o o-batterystorage-element_64",
               "blocks": [
@@ -481,22 +459,12 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "image",
-              "cls": "o o-batterystorage-element_67",
-              "src": "/assets/db2c20-ST10000-on-House.webp",
-              "alt": "MRE Electrical Solar Battery Storage"
             }
           ]
         },
         {
           "cls": "band b-batterystorage-2",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-batterystorage-wSection_14"
-            },
             {
               "type": "text",
               "cls": "o o-batterystorage-element_111",
@@ -829,10 +797,6 @@
           "cls": "band b-electricalservices-0",
           "objects": [
             {
-              "type": "box",
-              "cls": "o o-electricalservices-element_119"
-            },
-            {
               "type": "text",
               "cls": "o o-electricalservices-element_118",
               "blocks": [
@@ -883,12 +847,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "image",
-              "cls": "o o-electricalservices-element_121",
-              "src": "/assets/d4c02d-electrician-working-in-living-room-1-1920.webp",
-              "alt": "MRE Electrical Services Toowoomba"
             }
           ]
         },
@@ -1305,10 +1263,6 @@
           "objects": [
             {
               "type": "box",
-              "cls": "o o-home-wSection_1"
-            },
-            {
-              "type": "box",
               "cls": "o o-home-group_4"
             },
             {
@@ -1460,12 +1414,6 @@
           "cls": "band b-home-2",
           "objects": [
             {
-              "type": "box",
-              "cls": "o o-home-wSection_24",
-              "src": "/assets/7ecf95-1920_wnv3qq_img_51b84642afd1b9fae41c079cdc08c193.webp",
-              "alt": ""
-            },
-            {
               "type": "text",
               "cls": "o o-home-element_170",
               "blocks": [
@@ -1603,22 +1551,12 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "image",
-              "cls": "o o-solarsystemstoowoomba-element_83",
-              "src": "/assets/6ae942-shocked-woman-checking-utility-bills-2022-11-07-23-32-05-utc.webp",
-              "alt": "MRE Electrical Solar Power Systems"
             }
           ]
         },
         {
           "cls": "band b-solarsystemstoowoomba-2",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-solarsystemstoowoomba-wSection_11"
-            },
             {
               "type": "text",
               "cls": "o o-solarsystemstoowoomba-element_95",
