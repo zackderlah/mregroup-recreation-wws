@@ -24,7 +24,7 @@ Largest height difference: 1.2%. Worst pixel difference: 28.1% (/about-us at 768
 - Every link on the original exists in WWS: **10 failing** (tel:0419701668 /about-us@1440; tel:0419701668 /about-us@390; tel:0419701668 /battery-storage@1440; tel:0419701668 /battery-storage@390; tel:0419701668 /contact@1440; tel:0419701668 /contact@390)
 - Every text block on the original is present in WWS: pass
 - Hover states match the original: pass
-- Editor view (18 page/breakpoint views): **8 hidden, 15 out of bounds** (About Us Mobile; Battery Storage Mobile; Contact Mobile; Electrical Services Mobile; Home Mobile); 13 sections show the editor's dark stage (transparent section on a transparent page)
+- Editor view (18 page/breakpoint views): **7 hidden, 14 out of bounds** (About Us Mobile; Battery Storage Mobile; Contact Mobile; Electrical Services Mobile; Home Mobile); 13 sections show the editor's dark stage (transparent section on a transparent page)
 
 ## Settings applied to the imported draft (not yet set by the importer)
 - Page background: transparent (full-width backdrops sit at negative z and an opaque page background hides them). The editor shows its dark stage through a transparent page, so the generator also paints the page colour as the lowest backdrop object of every section.
