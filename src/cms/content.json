@@ -513,34 +513,16 @@
               "cls": "o o-batterystorage-wSection_7"
             },
             {
-              "type": "text",
-              "cls": "o o-batterystorage-element_109",
-              "blocks": [
-                {
-                  "tag": "img",
-                  "src": "/assets/a8abbc-72-96-or-142-kWh-Battery-Storage-Capacity.webp"
-                },
-                {
-                  "tag": "img",
-                  "src": "/assets/Backup-supply_in_a-power-outage.webp"
-                },
-                {
-                  "tag": "img",
-                  "src": "/assets/Compatible-with_most_modern_Solar-Systems.webp"
-                },
-                {
-                  "tag": "img",
-                  "src": "/assets/10-year-warranty.webp"
-                },
-                {
-                  "tag": "img",
-                  "src": "/assets/Easy-Monitoring_App_and-Portal.webp"
-                },
-                {
-                  "tag": "img",
-                  "src": "/assets/Australian-Designed-for-Australian-Conditions.webp"
-                }
-              ]
+              "type": "image",
+              "cls": "o o-batterystorage-element_109__i0",
+              "src": "/assets/a8abbc-72-96-or-142-kWh-Battery-Storage-Capacity.webp",
+              "alt": "7.2, 9.6 or 14.2 kWh Battery Storage Capacity"
+            },
+            {
+              "type": "image",
+              "cls": "o o-batterystorage-element_109__i1",
+              "src": "/assets/93641f-Backup-supply_in_a-power-outage.webp",
+              "alt": "Backup supply in a power outage*"
             },
             {
               "type": "image",
@@ -549,10 +531,124 @@
               "alt": "Redback solar battery storage large"
             },
             {
+              "type": "text",
+              "cls": "o o-batterystorage-element_109__t0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "7.2, 9.6 or 14.2 kWh Battery Storage Capacity",
+                      "style": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-batterystorage-element_109__t1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Backup supply in a power outage*",
+                      "style": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "type": "image",
               "cls": "o o-batterystorage-element_108",
               "src": "/assets/17f3a4-SB7200-Small.webp",
               "alt": "Redback solar battery storage small"
+            },
+            {
+              "type": "image",
+              "cls": "o o-batterystorage-element_109__i2",
+              "src": "/assets/5ee0a2-Compatible-with_most_modern_Solar-Systems.webp",
+              "alt": "Compatible with most modern Solar Systems"
+            },
+            {
+              "type": "image",
+              "cls": "o o-batterystorage-element_109__i3",
+              "src": "/assets/832deb-10-year-warranty.webp",
+              "alt": "10 year warranty"
+            },
+            {
+              "type": "text",
+              "cls": "o o-batterystorage-element_109__t2",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Compatible with most modern Solar Systems",
+                      "style": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-batterystorage-element_109__t3",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "10 year warranty",
+                      "style": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "cls": "o o-batterystorage-element_109__i4",
+              "src": "/assets/001375-Easy-Monitoring_App_and-Portal.webp",
+              "alt": "Easy Monitoring App and Portal"
+            },
+            {
+              "type": "image",
+              "cls": "o o-batterystorage-element_109__i5",
+              "src": "/assets/395f0c-Australian-Designed-for-Australian-Conditions.webp",
+              "alt": "Australian Designed for Australian Conditions"
+            },
+            {
+              "type": "text",
+              "cls": "o o-batterystorage-element_109__t4",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Easy Monitoring App and Portal",
+                      "style": ""
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-batterystorage-element_109__t5",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Australian Designed for Australian Conditions",
+                      "style": ""
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
