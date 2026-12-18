@@ -10,12 +10,12 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 
 | Route | 1440px | 1280px | 768px | 390px |
 |---|---|---|---|---|
-| /about-us | 3.1% (h +0%) | 8.7% (h -1.2%) | 28.1% (h +0%) | 6.3% (h +0%) |
+| /about-us | 3% (h +0%) | 8.5% (h -1.2%) | 28.1% (h +0%) | 8.4% (h +0%) |
 | /battery-storage | 2.2% (h +0%) | 9.4% (h +0.9%) | 6.3% (h +0%) | 3.6% (h +0%) |
 | /contact | 0.9% (h +0%) | 1.3% (h +0%) | 1.3% (h +0%) | 2.1% (h +0%) |
 | /electrical-services | 2.1% (h +0%) | 2.7% (h +0%) | 6.7% (h +0%) | 5.7% (h +0%) |
-| / | 3.9% (h +0%) | 4.5% (h +0%) | 2.9% (h +0%) | 2.7% (h +0%) |
-| /solar-systems-toowoomba | 2.5% (h +0%) | 3% (h +0%) | 7.2% (h +0%) | 5% (h +0%) |
+| / | 3.7% (h +0%) | 4.4% (h +0%) | 2.9% (h +0%) | 2.7% (h +0%) |
+| /solar-systems-toowoomba | 1.4% (h +0%) | 1.8% (h +0%) | 4.9% (h +0%) | 2% (h +0%) |
 
 Largest height difference: 1.2%. Worst pixel difference: 28.1% (/about-us at 768px).
 
@@ -23,6 +23,7 @@ Largest height difference: 1.2%. Worst pixel difference: 28.1% (/about-us at 768
 - Page background: transparent (full-width backdrops sit at negative z and an opaque page background hides them). The editor shows its dark stage through a transparent page, so the generator also paints the page colour as the lowest backdrop object of every section.
 - Desktop scale-up: 1.25 (the generator emits the 1440 design at 0.8x so WWS's 1024-px column scales back to the original size).
 - Menu: hamburger set per breakpoint where the original shows one.
+- Hover states (button fill/text swaps) are rebuilt as a transparent hover button laid over the element, taken from the hover capture in the dump.
 
 ## Known differences (WWS limitations, not content problems)
 - Buttons with a border are rebuilt as a bordered box with the label as linked text (WWS's Button has no border), so they are no longer WWS Button objects.
