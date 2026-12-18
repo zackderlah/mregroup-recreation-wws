@@ -10,11 +10,11 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 
 | Route | 1440px | 1280px | 768px | 390px |
 |---|---|---|---|---|
-| /about-us | 3% (h +0%) | 8.5% (h -1.2%) | 28.1% (h +0%) | 8.4% (h +0%) |
+| /about-us | 3.1% (h +0%) | 8.7% (h -1.2%) | 28.1% (h +0%) | 6.3% (h +0%) |
 | /battery-storage | 2.2% (h +0%) | 9.4% (h +0.9%) | 6.3% (h +0%) | 3.6% (h +0%) |
 | /contact | 0.9% (h +0%) | 1.3% (h +0%) | 1.3% (h +0%) | 2.1% (h +0%) |
 | /electrical-services | 2.1% (h +0%) | 2.7% (h +0%) | 6.7% (h +0%) | 5.7% (h +0%) |
-| / | 3.7% (h +0%) | 4.4% (h +0%) | 2.9% (h +0%) | 2.7% (h +0%) |
+| / | 3.9% (h +0%) | 4.5% (h +0%) | 2.9% (h +0%) | 2.7% (h +0%) |
 | /solar-systems-toowoomba | 1.4% (h +0%) | 1.8% (h +0%) | 4.9% (h +0%) | 2% (h +0%) |
 
 Largest height difference: 1.2%. Worst pixel difference: 28.1% (/about-us at 768px).
