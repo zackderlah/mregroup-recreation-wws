@@ -12,10 +12,10 @@ The repo was imported into WWS (Import from GitHub, public repo, no token), the 
 |---|---|---|---|---|
 | /about-us | 3.1% (h +0%) | 8.7% (h -1.2%) | 28.1% (h +0%) | 6.3% (h +0%) |
 | /battery-storage | 2.2% (h +0%) | 9.4% (h +0.9%) | 6.3% (h +0%) | 3.6% (h +0%) |
-| /contact | 0.9% (h +0%) | 1.3% (h +0%) | 1.2% (h +0%) | 2.1% (h +0%) |
+| /contact | 0.9% (h +0%) | 1.3% (h +0%) | 1.3% (h +0%) | 2.1% (h +0%) |
 | /electrical-services | 2.1% (h +0%) | 2.7% (h +0%) | 6.7% (h +0%) | 5.7% (h +0%) |
 | / | 3.9% (h +0%) | 4.5% (h +0%) | 2.9% (h +0%) | 2.7% (h +0%) |
-| /solar-systems-toowoomba | 2.4% (h +0%) | 2.9% (h +0%) | 7.2% (h +0%) | 5% (h +0%) |
+| /solar-systems-toowoomba | 2.5% (h +0%) | 3% (h +0%) | 7.2% (h +0%) | 5% (h +0%) |
 
 Largest height difference: 1.2%. Worst pixel difference: 28.1% (/about-us at 768px).
 
@@ -25,7 +25,7 @@ Largest height difference: 1.2%. Worst pixel difference: 28.1% (/about-us at 768
 - Menu: hamburger set per breakpoint where the original shows one.
 
 ## Known differences (WWS limitations, not content problems)
-- Buttons with a transparent background and a border (outline buttons) lose their border and take WWS's default fill.
-- The hamburger icon renders smaller and grey in WWS than in the original.
+- Buttons with a border are rebuilt as a bordered box with the label as linked text (WWS's Button has no border), so they are no longer WWS Button objects.
+- The hamburger icon is WWS's own: set to a dark 3-bar icon at about the original size and position, but the bars are thinner.
 - Between 1024 and 1199 px WWS shows the desktop design where the original has its own layout.
 - Form submission is not wired (no endpoint).
