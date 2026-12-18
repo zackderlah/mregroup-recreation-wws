@@ -41,9 +41,8 @@
 .o-aboutus-element_140{padding:4px 4px 4px 4px;box-sizing:border-box}
 .o-aboutus-element_140 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:32px;line-height:38.4px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
 .b-aboutus-1{background-image:url('/assets/4b6225-plans-bg.webp');background-size:cover;background-position:50% 100%;background-repeat:no-repeat}
-.o-aboutus-element_142__bg{display:block;position:absolute;top:0px;height:390.4px;left:34.4px;width:376px;z-index:17;background-color:rgb(241, 197, 14)}
-.o-aboutus-element_142{display:block;position:absolute;top:13.6px;height:376.8px;left:34.4px;width:376px;z-index:18}
-.o-aboutus-element_142{padding:0px 0px 0px 0px;box-sizing:border-box}
+.o-aboutus-element_142{display:block;position:absolute;top:0px;height:390.4px;left:34.4px;width:376px;z-index:18;background-color:rgb(241, 197, 14)}
+.o-aboutus-element_142{padding:16px 40px 0px 40px;box-sizing:border-box}
 .o-aboutus-element_142 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:27.2px;line-height:32px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_142 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_142 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -307,11 +306,10 @@
 .o-home-element_170{display:block;position:absolute;top:64px;height:64px;left:calc(50% + -480px);width:960px;z-index:12}
 .o-home-element_170{padding:16px 16px 16px 16px;box-sizing:border-box}
 .o-home-element_170 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:27.2px;line-height:32px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
-.o-home-element_169__bg{display:block;position:absolute;top:159.2px;height:280px;left:calc(50% + -400px);width:800px;z-index:10;background-color:rgb(241, 197, 14)}
 .o-home-element_169-icon{display:block;position:absolute;top:-1341.6px;height:0px;left:0px;width:0px;z-index:11}
-.o-home-element_169-icon img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
-.o-home-element_169{display:block;position:absolute;top:505.6px;height:148.8px;left:calc(50% + -400px);width:800px;z-index:11}
-.o-home-element_169{padding:0px 0px 0px 0px;box-sizing:border-box}
+.o-home-element_169-icon img{width:100%;height:100%;object-fit:contain;object-position:0% 0%}
+.o-home-element_169{display:block;position:absolute;top:159.2px;height:280px;left:calc(50% + -400px);width:800px;z-index:11;background-color:rgb(241, 197, 14)}
+.o-home-element_169{padding:16px 16px 16px 16px;box-sizing:border-box}
 .o-home-element_169 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_169 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:14.4px;line-height:19.2px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-home-element_169 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:27.2px;line-height:32px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -452,9 +450,8 @@
 .o-aboutus-element_140{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-aboutus-element_140 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
 .b-aboutus-1{background-image:url('/assets/4b6225-plans-bg.webp');background-size:cover;background-position:50% 100%;background-repeat:no-repeat}
-.o-aboutus-element_142__bg{display:block;position:absolute;top:300px;height:521px;left:0;width:100%;z-index:-99983;background-color:rgb(241, 197, 14)}
-.o-aboutus-element_142{display:block;position:absolute;top:348px;height:473px;left:0;width:100%;z-index:18}
-.o-aboutus-element_142{padding:0px 0px 0px 0px;box-sizing:border-box}
+.o-aboutus-element_142{display:block;position:absolute;top:300px;height:521px;left:0;width:100%;z-index:18;background-color:rgb(241, 197, 14)}
+.o-aboutus-element_142{padding:50px 50px 0px 50px;box-sizing:border-box}
 .o-aboutus-element_142 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_142 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_142 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -718,7 +715,6 @@
 .o-home-element_170{display:block;position:absolute;top:80px;height:73px;left:calc(50% + -384px);width:768px;z-index:12}
 .o-home-element_170{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_170 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
-.o-home-element_169__bg{display:none}
 .o-home-element_169-icon{display:block;position:absolute;top:-2472px;height:0px;left:0px;width:0px;z-index:11}
 .o-home-element_169-icon img{width:100%;height:100%;object-fit:contain;object-position:0% 0%}
 .o-home-element_169{display:block;position:absolute;top:192px;height:350px;left:calc(50% + -384px);width:768px;z-index:11;background-color:rgb(241, 197, 14)}
@@ -864,9 +860,8 @@
 .o-aboutus-element_140{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-aboutus-element_140 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:34px;line-height:40px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
 .b-aboutus-1{background-image:url('/assets/4b6225-plans-bg.webp');background-size:cover;background-position:50% 100%;background-repeat:no-repeat}
-.o-aboutus-element_142__bg{display:block;position:absolute;top:300px;height:435px;left:0;width:100%;z-index:-99983;background-color:rgb(241, 197, 14)}
-.o-aboutus-element_142{display:block;position:absolute;top:348px;height:387px;left:0;width:100%;z-index:18}
-.o-aboutus-element_142{padding:0px 0px 0px 0px;box-sizing:border-box}
+.o-aboutus-element_142{display:block;position:absolute;top:300px;height:435px;left:0;width:100%;z-index:18;background-color:rgb(241, 197, 14)}
+.o-aboutus-element_142{padding:50px 50px 0px 50px;box-sizing:border-box}
 .o-aboutus-element_142 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_142 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_142 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:16px;line-height:19px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1130,7 +1125,6 @@
 .o-home-element_170{display:block;position:absolute;top:80px;height:73px;left:0;width:100%;z-index:12}
 .o-home-element_170{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_170 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
-.o-home-element_169__bg{display:none}
 .o-home-element_169-icon{display:block;position:absolute;top:-2472px;height:0px;left:0px;width:0px;z-index:11}
 .o-home-element_169-icon img{width:100%;height:100%;object-fit:contain;object-position:0% 0%}
 .o-home-element_169{display:block;position:absolute;top:192px;height:350px;left:0;width:100%;z-index:11;background-color:rgb(241, 197, 14)}
@@ -1276,9 +1270,8 @@
 .o-aboutus-element_140{padding:5px 5px 5px 5px;box-sizing:border-box}
 .o-aboutus-element_140 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:28px;line-height:33px;font-weight:400;color:rgb(26, 26, 26);text-align:center;margin-top:0px;margin-bottom:0px}
 .b-aboutus-1{background-image:url('/assets/4b6225-plans-bg.webp');background-size:cover;background-position:50% 100%;background-repeat:no-repeat}
-.o-aboutus-element_142__bg{display:block;position:absolute;top:200px;height:383px;left:0;width:100%;z-index:-99983;background-color:rgb(241, 197, 14)}
-.o-aboutus-element_142{display:block;position:absolute;top:228px;height:355px;left:0;width:100%;z-index:18}
-.o-aboutus-element_142{padding:0px 0px 0px 0px;box-sizing:border-box}
+.o-aboutus-element_142{display:block;position:absolute;top:200px;height:383px;left:0;width:100%;z-index:18;background-color:rgb(241, 197, 14)}
+.o-aboutus-element_142{padding:30px 20px 0px 20px;box-sizing:border-box}
 .o-aboutus-element_142 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:26px;line-height:31px;font-weight:500;color:rgb(20, 20, 20);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_142 > :nth-child(2){font-family:"DM Sans", sans-serif;font-size:15px;line-height:18px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
 .o-aboutus-element_142 > :nth-child(3){font-family:"DM Sans", sans-serif;font-size:15px;line-height:18px;font-weight:400;color:rgb(26, 26, 26);text-align:left;margin-top:0px;margin-bottom:0px}
@@ -1542,7 +1535,6 @@
 .o-home-element_170{display:block;position:absolute;top:30px;height:71px;left:calc(50% + -160px);width:320px;z-index:12}
 .o-home-element_170{padding:20px 20px 20px 20px;box-sizing:border-box}
 .o-home-element_170 > :nth-child(1){font-family:"DM Sans", sans-serif;font-size:26px;line-height:31px;font-weight:500;color:rgb(20, 20, 20);text-align:center;margin-top:0px;margin-bottom:0px}
-.o-home-element_169__bg{display:none}
 .o-home-element_169-icon{display:block;position:absolute;top:-2592px;height:0px;left:0px;width:0px;z-index:11}
 .o-home-element_169-icon img{width:100%;height:100%;object-fit:contain;object-position:0% 0%}
 .o-home-element_169{display:block;position:absolute;top:140px;height:350px;left:calc(50% + -160px);width:320px;z-index:11;background-color:rgb(241, 197, 14)}

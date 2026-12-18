@@ -233,10 +233,6 @@
           "cls": "band b-aboutus-1",
           "objects": [
             {
-              "type": "box",
-              "cls": "o o-aboutus-element_142__bg"
-            },
-            {
               "type": "text",
               "cls": "o o-aboutus-element_142",
               "blocks": [
@@ -1529,10 +1525,6 @@
               ]
             },
             {
-              "type": "box",
-              "cls": "o o-home-element_169__bg"
-            },
-            {
               "type": "text",
               "cls": "o o-home-element_169",
               "blocks": [
@@ -1567,7 +1559,7 @@
             {
               "type": "bgimage",
               "cls": "o o-home-element_169-icon",
-              "src": "/assets/5e491e-Slide-1.png",
+              "src": "/assets/7a3549-info-9a6287571384d257437ac6623ecbe460.png",
               "alt": ""
             }
           ]
