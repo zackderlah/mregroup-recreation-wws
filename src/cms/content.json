@@ -3,6 +3,34 @@
     "name": "MRE Electrical",
     "header": [
       {
+        "type": "image",
+        "cls": "o o-h-element_8",
+        "src": "/assets/a4dc11-MRE-800x400-tony-electrical-holdings-plug-modified-R.webp",
+        "alt": "",
+        "href": "/"
+      },
+      {
+        "type": "text",
+        "cls": "o o-h-element_32",
+        "blocks": [
+          {
+            "tag": "h3",
+            "runs": [
+              {
+                "text": "0419 701 668",
+                "style": "color:rgb(13, 36, 75)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "bgimage",
+        "cls": "o o-h-element_32-icon",
+        "src": "/assets/icon-0c5d2346a6.svg",
+        "alt": ""
+      },
+      {
         "type": "menu",
         "cls": "o o-h-element_15",
         "items": [
@@ -32,34 +60,6 @@
           }
         ],
         "icon": "/assets/icon-b7299c5608.svg"
-      },
-      {
-        "type": "image",
-        "cls": "o o-h-element_8",
-        "src": "/assets/a4dc11-MRE-800x400-tony-electrical-holdings-plug-modified-R.webp",
-        "alt": "",
-        "href": "/"
-      },
-      {
-        "type": "text",
-        "cls": "o o-h-element_32",
-        "blocks": [
-          {
-            "tag": "h3",
-            "runs": [
-              {
-                "text": "0419 701 668",
-                "style": "color:rgb(13, 36, 75)"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "bgimage",
-        "cls": "o o-h-element_32-icon",
-        "src": "/assets/icon-0c5d2346a6.svg",
-        "alt": ""
       }
     ],
     "footer": [
@@ -283,6 +283,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-b-aboutus-2-fill"
+            },
+            {
+              "type": "box",
               "cls": "o o-aboutus-wSection_21"
             },
             {
@@ -339,6 +343,10 @@
         {
           "cls": "band b-aboutus-3",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-aboutus-3-fill"
+            },
             {
               "type": "box",
               "cls": "o o-aboutus-group_49"
@@ -510,6 +518,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-b-batterystorage-3-fill"
+            },
+            {
+              "type": "box",
               "cls": "o o-batterystorage-wSection_7"
             },
             {
@@ -657,6 +669,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-b-batterystorage-4-fill"
+            },
+            {
+              "type": "box",
               "cls": "o o-batterystorage-group_33"
             },
             {
@@ -726,6 +742,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-b-contact-0-fill"
+            },
+            {
+              "type": "box",
               "cls": "o o-contact-element_159"
             },
             {
@@ -748,6 +768,10 @@
         {
           "cls": "band b-contact-1",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-contact-1-fill"
+            },
             {
               "type": "text",
               "cls": "o o-contact-element_160",
@@ -795,6 +819,10 @@
           "cls": "band b-contact-2",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-b-contact-2-fill"
+            },
+            {
               "type": "text",
               "cls": "o o-contact-element_161",
               "blocks": [
@@ -814,6 +842,10 @@
         {
           "cls": "band b-contact-3",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-contact-3-fill"
+            },
             {
               "type": "form",
               "cls": "o o-contact-element_155",
@@ -949,6 +981,10 @@
         {
           "cls": "band b-electricalservices-2",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-electricalservices-2-fill"
+            },
             {
               "type": "box",
               "cls": "o o-electricalservices-wSection_17"
@@ -1170,6 +1206,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-b-electricalservices-3-fill"
+            },
+            {
+              "type": "box",
               "cls": "o o-electricalservices-group_37"
             },
             {
@@ -1237,6 +1277,10 @@
         {
           "cls": "band b-home-0",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-home-0-fill"
+            },
             {
               "type": "image",
               "cls": "o o-home-element_14",
@@ -1579,6 +1623,10 @@
         {
           "cls": "band b-solarsystemstoowoomba-0",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-solarsystemstoowoomba-0-fill"
+            },
             {
               "type": "text",
               "cls": "o o-solarsystemstoowoomba-element_80",
@@ -1957,6 +2005,10 @@
           "objects": [
             {
               "type": "box",
+              "cls": "o o-b-solarsystemstoowoomba-3-fill"
+            },
+            {
+              "type": "box",
               "cls": "o o-solarsystemstoowoomba-wSection_12"
             },
             {
@@ -2023,6 +2075,10 @@
         {
           "cls": "band b-solarsystemstoowoomba-4",
           "objects": [
+            {
+              "type": "box",
+              "cls": "o o-b-solarsystemstoowoomba-4-fill"
+            },
             {
               "type": "box",
               "cls": "o o-solarsystemstoowoomba-group_32"
