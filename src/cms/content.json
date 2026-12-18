@@ -233,6 +233,10 @@
           "cls": "band b-aboutus-1",
           "objects": [
             {
+              "type": "box",
+              "cls": "o o-aboutus-element_142__bg"
+            },
+            {
               "type": "text",
               "cls": "o o-aboutus-element_142",
               "blocks": [
@@ -281,10 +285,6 @@
         {
           "cls": "band b-aboutus-2",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-b-aboutus-2-fill"
-            },
             {
               "type": "box",
               "cls": "o o-aboutus-wSection_21"
@@ -343,10 +343,6 @@
         {
           "cls": "band b-aboutus-3",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-b-aboutus-3-fill"
-            },
             {
               "type": "box",
               "cls": "o o-aboutus-group_49"
@@ -518,10 +514,6 @@
           "objects": [
             {
               "type": "box",
-              "cls": "o o-b-batterystorage-3-fill"
-            },
-            {
-              "type": "box",
               "cls": "o o-batterystorage-wSection_7"
             },
             {
@@ -669,10 +661,6 @@
           "objects": [
             {
               "type": "box",
-              "cls": "o o-b-batterystorage-4-fill"
-            },
-            {
-              "type": "box",
               "cls": "o o-batterystorage-group_33"
             },
             {
@@ -742,10 +730,6 @@
           "objects": [
             {
               "type": "box",
-              "cls": "o o-b-contact-0-fill"
-            },
-            {
-              "type": "box",
               "cls": "o o-contact-element_159"
             },
             {
@@ -768,10 +752,6 @@
         {
           "cls": "band b-contact-1",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-b-contact-1-fill"
-            },
             {
               "type": "text",
               "cls": "o o-contact-element_160",
@@ -819,10 +799,6 @@
           "cls": "band b-contact-2",
           "objects": [
             {
-              "type": "box",
-              "cls": "o o-b-contact-2-fill"
-            },
-            {
               "type": "text",
               "cls": "o o-contact-element_161",
               "blocks": [
@@ -842,10 +818,6 @@
         {
           "cls": "band b-contact-3",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-b-contact-3-fill"
-            },
             {
               "type": "form",
               "cls": "o o-contact-element_155",
@@ -981,10 +953,6 @@
         {
           "cls": "band b-electricalservices-2",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-b-electricalservices-2-fill"
-            },
             {
               "type": "box",
               "cls": "o o-electricalservices-wSection_17"
@@ -1206,10 +1174,6 @@
           "objects": [
             {
               "type": "box",
-              "cls": "o o-b-electricalservices-3-fill"
-            },
-            {
-              "type": "box",
               "cls": "o o-electricalservices-group_37"
             },
             {
@@ -1277,10 +1241,6 @@
         {
           "cls": "band b-home-0",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-b-home-0-fill"
-            },
             {
               "type": "image",
               "cls": "o o-home-element_14",
@@ -1569,6 +1529,10 @@
               ]
             },
             {
+              "type": "box",
+              "cls": "o o-home-element_169__bg"
+            },
+            {
               "type": "text",
               "cls": "o o-home-element_169",
               "blocks": [
@@ -1603,7 +1567,7 @@
             {
               "type": "bgimage",
               "cls": "o o-home-element_169-icon",
-              "src": "/assets/7a3549-info-9a6287571384d257437ac6623ecbe460.png",
+              "src": "/assets/5e491e-Slide-1.png",
               "alt": ""
             }
           ]
@@ -1623,10 +1587,6 @@
         {
           "cls": "band b-solarsystemstoowoomba-0",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-b-solarsystemstoowoomba-0-fill"
-            },
             {
               "type": "text",
               "cls": "o o-solarsystemstoowoomba-element_80",
@@ -2005,10 +1965,6 @@
           "objects": [
             {
               "type": "box",
-              "cls": "o o-b-solarsystemstoowoomba-3-fill"
-            },
-            {
-              "type": "box",
               "cls": "o o-solarsystemstoowoomba-wSection_12"
             },
             {
@@ -2058,27 +2014,69 @@
             },
             {
               "type": "image",
-              "cls": "o o-solarsystemstoowoomba-element_98",
+              "cls": "o o-solarsystemstoowoomba-element_98__i0",
               "src": "/assets/05ac27-REC-Solar-Logo-600px.png",
-              "alt": "",
-              "href": "/assets/REC-Solar-Logo-600px-lagebkbx.png"
+              "alt": "REC-Solar-Logo-600px"
             },
             {
               "type": "image",
-              "cls": "o o-solarsystemstoowoomba-element_101",
+              "cls": "o o-solarsystemstoowoomba-element_101__i0",
               "src": "/assets/47ad00-fronius-logo-vector.svg",
-              "alt": "",
-              "href": "/assets/fronius-logo-vector-lagexero.svg"
+              "alt": "fronius-logo-vector"
+            },
+            {
+              "type": "image",
+              "cls": "o o-solarsystemstoowoomba-element_98__i1",
+              "src": "/assets/e1e75e-Trina_Solar_logo-600px.png",
+              "alt": "Trina_Solar_logo-600px"
+            },
+            {
+              "type": "image",
+              "cls": "o o-solarsystemstoowoomba-element_101__i1",
+              "src": "/assets/7010de-Sungrow-600px.png",
+              "alt": "Sungrow-600px"
+            },
+            {
+              "type": "image",
+              "cls": "o o-solarsystemstoowoomba-element_98__i2",
+              "src": "/assets/9e8062-Sumec-Phono-Solar-logo-600px.png",
+              "alt": "Sumec-Phono-Solar-logo-600px"
+            },
+            {
+              "type": "image",
+              "cls": "o o-solarsystemstoowoomba-element_101__i2",
+              "src": "/assets/801dd2-sunways-logo-600px.png",
+              "alt": "sunways logo 600px"
+            },
+            {
+              "type": "image",
+              "cls": "o o-solarsystemstoowoomba-element_98__i3",
+              "src": "/assets/f3efbb-canadian-solar-logo-600px.png",
+              "alt": "canadian-solar-logo-600px"
+            },
+            {
+              "type": "image",
+              "cls": "o o-solarsystemstoowoomba-element_101__i3",
+              "src": "/assets/fdafdf-Goodwe.png",
+              "alt": "Goodwe"
+            },
+            {
+              "type": "image",
+              "cls": "o o-solarsystemstoowoomba-element_98__i4",
+              "src": "/assets/d008be-Hyundai_Solar_Au-600px.png",
+              "alt": "Hyundai_Solar_Au-600px"
+            },
+            {
+              "type": "image",
+              "cls": "o o-solarsystemstoowoomba-element_98__i5",
+              "src": "/assets/cd6100-Suntech-logo-600px.png",
+              "alt": "Suntech-logo-600px"
             }
           ]
         },
         {
           "cls": "band b-solarsystemstoowoomba-4",
           "objects": [
-            {
-              "type": "box",
-              "cls": "o o-b-solarsystemstoowoomba-4-fill"
-            },
             {
               "type": "box",
               "cls": "o o-solarsystemstoowoomba-group_32"
