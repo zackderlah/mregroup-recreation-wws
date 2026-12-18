@@ -111,6 +111,13 @@
 .o-batterystorage-element_109 > :nth-child(5) img{display:inline-block;width:100px;height:99.2px}
 .o-batterystorage-element_109 > :nth-child(6){margin-top:0px;margin-bottom:0px;text-align:left;line-height:0}
 .o-batterystorage-element_109 > :nth-child(6) img{display:inline-block;width:99.2px;height:99.2px}
+.o-batterystorage-element_109{display:flex;flex-direction:row;flex-wrap:wrap;align-content:center;justify-content:flex-start;align-items:flex-start}
+.o-batterystorage-element_109 > :nth-child(1){flex:none;width:100px;margin-left:108px;margin-top:0px;margin-bottom:0px}
+.o-batterystorage-element_109 > :nth-child(2){flex:none;width:99.2px;margin-left:243.2px;margin-top:0px;margin-bottom:62.4px}
+.o-batterystorage-element_109 > :nth-child(3){flex:none;width:100px;margin-left:108px;margin-top:0px;margin-bottom:0px}
+.o-batterystorage-element_109 > :nth-child(4){flex:none;width:99.2px;margin-left:243.2px;margin-top:0px;margin-bottom:62.4px}
+.o-batterystorage-element_109 > :nth-child(5){flex:none;width:100px;margin-left:108px;margin-top:0px;margin-bottom:0px}
+.o-batterystorage-element_109 > :nth-child(6){flex:none;width:99.2px;margin-left:243.2px;margin-top:0px;margin-bottom:0px}
 .o-batterystorage-element_107{display:block;position:absolute;top:72.8px;height:400px;left:calc(50% + -472.8px);width:151.2px;z-index:17}
 .o-batterystorage-element_107 img{width:100%;height:100%;object-fit:cover;object-position:0% 50%}
 .o-batterystorage-element_108{display:block;position:absolute;top:177.6px;height:329.6px;left:calc(50% + -364px);width:140px;z-index:18}
@@ -482,6 +489,13 @@
 .o-batterystorage-element_109 > :nth-child(5) img{display:inline-block;width:103px;height:103px}
 .o-batterystorage-element_109 > :nth-child(6){margin-top:0px;margin-bottom:0px;text-align:left;line-height:0}
 .o-batterystorage-element_109 > :nth-child(6) img{display:inline-block;width:103px;height:103px}
+.o-batterystorage-element_109{display:flex;flex-direction:row;flex-wrap:wrap;align-content:center;justify-content:flex-start;align-items:flex-start}
+.o-batterystorage-element_109 > :nth-child(1){flex:none;width:103px;margin-left:132px;margin-top:0px;margin-bottom:0px}
+.o-batterystorage-element_109 > :nth-child(2){flex:none;width:103px;margin-left:298px;margin-top:0px;margin-bottom:73px}
+.o-batterystorage-element_109 > :nth-child(3){flex:none;width:103px;margin-left:132px;margin-top:0px;margin-bottom:0px}
+.o-batterystorage-element_109 > :nth-child(4){flex:none;width:103px;margin-left:298px;margin-top:0px;margin-bottom:73px}
+.o-batterystorage-element_109 > :nth-child(5){flex:none;width:103px;margin-left:132px;margin-top:0px;margin-bottom:0px}
+.o-batterystorage-element_109 > :nth-child(6){flex:none;width:103px;margin-left:298px;margin-top:0px;margin-bottom:0px}
 .o-batterystorage-element_107{display:block;position:absolute;top:65px;height:400px;left:calc(50% + -160px);width:151px;z-index:17}
 .o-batterystorage-element_107 img{width:100%;height:100%;object-fit:cover;object-position:0% 50%}
 .o-batterystorage-element_108{display:block;position:absolute;top:135px;height:329px;left:calc(50% + 20px);width:140px;z-index:18}
@@ -854,6 +868,13 @@
 .o-batterystorage-element_109 > :nth-child(5) img{display:inline-block;width:103px;height:103px}
 .o-batterystorage-element_109 > :nth-child(6){margin-top:0px;margin-bottom:0px;text-align:left;line-height:0}
 .o-batterystorage-element_109 > :nth-child(6) img{display:inline-block;width:103px;height:103px}
+.o-batterystorage-element_109{display:flex;flex-direction:row;flex-wrap:wrap;align-content:center;justify-content:flex-start;align-items:flex-start}
+.o-batterystorage-element_109 > :nth-child(1){flex:none;width:103px;margin-left:132px;margin-top:0px;margin-bottom:0px}
+.o-batterystorage-element_109 > :nth-child(2){flex:none;width:103px;margin-left:298px;margin-top:0px;margin-bottom:73px}
+.o-batterystorage-element_109 > :nth-child(3){flex:none;width:103px;margin-left:132px;margin-top:0px;margin-bottom:0px}
+.o-batterystorage-element_109 > :nth-child(4){flex:none;width:103px;margin-left:298px;margin-top:0px;margin-bottom:73px}
+.o-batterystorage-element_109 > :nth-child(5){flex:none;width:103px;margin-left:132px;margin-top:0px;margin-bottom:0px}
+.o-batterystorage-element_109 > :nth-child(6){flex:none;width:103px;margin-left:298px;margin-top:0px;margin-bottom:0px}
 .o-batterystorage-element_107{display:block;position:absolute;top:65px;height:400px;left:calc(50% + -160px);width:151px;z-index:17}
 .o-batterystorage-element_107 img{width:100%;height:100%;object-fit:cover;object-position:0% 50%}
 .o-batterystorage-element_108{display:block;position:absolute;top:135px;height:329px;left:calc(50% + 20px);width:140px;z-index:18}
